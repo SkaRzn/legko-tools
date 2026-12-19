@@ -2,6 +2,7 @@ import '@fontsource-variable/manrope';
 import './globals.css';
 import './tools.css';
 import './catalog-icons.css';
+import './workbench-fix.css';
 import Link from 'next/link';
 
 export const metadata = {

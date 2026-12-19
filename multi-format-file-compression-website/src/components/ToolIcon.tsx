@@ -19,7 +19,11 @@ const categoryIcons: Record<string, LucideIcon> = {
   'Видео': VideoIcon,
   'Аудио': Music,
   'Другое': Shapes,
-  'Блог': Newspaper
+  'Блог': Newspaper,
+  'PDF и документы': Files,
+  'Аудио и видео': VideoIcon,
+  'Текст и интернет': Globe,
+  'Другие темы': Shapes
 };
 
 export function CategoryIcon({ category, size = 18 }: { category: string; size?: number }) {

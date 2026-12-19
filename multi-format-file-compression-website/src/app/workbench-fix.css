@@ -1,0 +1,15 @@
+/* Long file names without spaces must never widen or shift the workbench. */
+.workbench, .wb, .wb > *, .wb-grid2, .wb-grid2 > *, .field, .dropzone, .result-box { min-width: 0; max-width: 100%; box-sizing: border-box; }
+.list { display: flex; flex-direction: column; gap: 10px; width: 100%; min-width: 0; }
+.list-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; min-width: 0; box-sizing: border-box; background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 14px; padding: 12px 14px; }
+.list-row > span { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; }
+.list-row strong, .result-box > strong { overflow-wrap: anywhere; word-break: break-word; line-height: 1.4; }
+.list-row small { color: #6b7280; }
+.list-row button { flex: 0 0 auto; }
+.result-box { width: 100%; }
+.result-box pre { max-width: 100%; }
+.field input, .field select, .field textarea { min-width: 0; max-width: 100%; box-sizing: border-box; }
+@media (max-width: 560px) {
+  .list-row { align-items: stretch; flex-direction: column; }
+  .list-row button { align-self: flex-start; }
+}

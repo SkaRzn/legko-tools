@@ -29,3 +29,18 @@
   .catalog-category-head h3 { font-size: 24px; }
   .catalog-subgroup { margin-top: 20px; }
 }
+
+/* The sidebar needs room for the icon, the full category name and the count. */
+.shell-main { width: min(1360px, 95%); }
+.catalog-shell { grid-template-columns: 264px minmax(0, 1fr); gap: 36px; }
+.catalog-sidebar { min-width: 0; }
+.catalog-sidebar nav { width: 100%; }
+.catalog-sidebar button { width: 100%; box-sizing: border-box; grid-template-columns: minmax(0, 1fr) auto; }
+.catalog-nav-label { min-width: 0; overflow: hidden; }
+.catalog-nav-label > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.catalog-sidebar strong { min-width: 30px; text-align: right; white-space: nowrap; }
+@media (max-width: 900px) {
+  .catalog-shell { grid-template-columns: 1fr; gap: 14px; }
+  .catalog-sidebar nav { flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
+  .catalog-sidebar button { flex: 0 0 auto; width: auto; }
+}

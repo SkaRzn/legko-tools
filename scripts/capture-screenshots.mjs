@@ -14,6 +14,7 @@ const base = 'http://127.0.0.1:3100';
 const pages = [
   ['home.png', '/'],
   ['tools.png', '/tools'],
+  ['blog.png', '/blog'],
   ['compress-image.png', '/compress/image'],
   ['convert-image.png', '/convert/image'],
   ['convert-audio.png', '/convert/audio'],
