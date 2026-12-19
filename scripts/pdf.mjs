@@ -14,6 +14,7 @@ const name = key => doc.newName(key);
 const maxPixels = 55000000;
 const quality = [76, 48, 28][level];
 const side = [2050, 1350, 980][level];
+const efficientBytesPerPixel = [0.34, 0.2, 0.13][level];
 sharp.cache(false);
 
 async function optimizeImage(obj) {
@@ -21,7 +22,10 @@ async function optimizeImage(obj) {
   if (obj.get('ImageMask').toString() === 'true' || !obj.get('Mask').isNull() || !obj.get('SMaskInData').isNull()) return;
   const w = obj.get('Width').asNumber(), h = obj.get('Height').asNumber();
   const length = obj.get('Length').asNumber();
-  if (length < 1500 || w*h > maxPixels || w*h < 4096 || obj.get('BitsPerComponent').asNumber() === 1) return;
+  const pixels = w * h;
+  if (length < 6000 || pixels > maxPixels || pixels < 4096 || obj.get('BitsPerComponent').asNumber() === 1) return;
+  const alreadyEfficient = length / pixels <= efficientBytesPerPixel;
+  if (alreadyEfficient && (Math.max(w, h) <= side || !obj.get('SMask').isNull())) return;
   const image = doc.loadImage(obj);
   let pix, rgb;
   try {
@@ -33,7 +37,7 @@ async function optimizeImage(obj) {
     if (obj.get('SMask').isNull()) photo.resize(side,side,{fit:'inside',withoutEnlargement:true});
     const gray = obj.get('ColorSpace').toString() === '/DeviceGray';
     if (gray) photo.toColourspace('b-w');
-    const {data,info} = await photo.jpeg({quality,mozjpeg:true}).toBuffer({resolveWithObject:true});
+    const {data,info} = await photo.jpeg({quality,mozjpeg:level===2}).toBuffer({resolveWithObject:true});
     if (data.length >= length) return;
     obj.writeRawStream(data);
     obj.put('Width',info.width); obj.put('Height',info.height);
@@ -51,9 +55,11 @@ for (let id=1;id<count;id++) {
   const obj = doc.newIndirect(id);
   try { await optimizeImage(obj); } catch { /* Keep unsupported image encodings intact. */ }
   finally { obj.destroy(); }
+  if (id % 100 === 0) console.error('PDF objects ' + id + '/' + count);
 }
 doc.getTrailer().get('Root').delete('Metadata');
-const saved = doc.saveToBuffer('garbage=4,compress=yes,compress-images=yes,compress-fonts=yes,compression-effort=100,objstms=yes');
+console.error('Saving optimized PDF');
+const saved = doc.saveToBuffer('garbage=4,compress=yes,compress-fonts=yes,compression-effort=10,objstms=yes');
 let best = Buffer.from(saved.asUint8Array());
 saved.destroy(); doc.destroy(); mupdf.emptyStore();
 if (flatten === 'yes') {
@@ -61,6 +67,7 @@ if (flatten === 'yes') {
   const flat = await PDFDocument.create();
   let total = 0;
   for (let i=0;i<pages;i++) {
+    console.error('Flattening page ' + (i + 1) + '/' + pages);
     const page = original.loadPage(i);
     const [x,y,r,b] = page.getBounds(), width=r-x, height=b-y;
     const scale = Math.min([2,1.5,1.15][level],side/Math.max(width,height));

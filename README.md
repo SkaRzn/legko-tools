@@ -1,6 +1,6 @@
 # Легко
 
-Сайт онлайн-инструментов для файлов, текста и повседневных задач. Приложение находится в папке multi-format-file-compression-website.
+Сайт онлайн-инструментов для файлов, текста и повседневных задач. Приложение находится в папке ..
 
 ## Скриншоты
 
@@ -30,7 +30,7 @@
 
 ## Запуск
 
-    cd "E:\DEV\PDF Compres\multi-format-file-compression-website"
+    cd "E:\DEV\PDF Compres\."
     npm install
     npm run build
     npm run start -- -p 3100

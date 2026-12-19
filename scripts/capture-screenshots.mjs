@@ -8,7 +8,7 @@ import { promisify } from 'node:util';
 
 const run = promisify(execFile);
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const appDir = path.join(repoRoot, 'multi-format-file-compression-website');
+const appDir = path.join(repoRoot, '.');
 const outDir = path.join(repoRoot, 'screenshots');
 const base = 'http://127.0.0.1:3100';
 const pages = [

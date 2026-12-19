@@ -10,3 +10,10 @@
 !.env.example
 .DS_Store
 Thumbs.db
+node_modules/
+.next/
+.legko-data/
+.smoke-fixtures/
+*.traineddata
+tsconfig.tsbuildinfo
+.env*.local
