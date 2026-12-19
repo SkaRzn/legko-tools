@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Catalog from '../../components/Catalog';
+import { ToolIcon } from '../../components/ToolIcon';
 import ToolWorkbench from '../../components/ToolWorkbench';
 import { categoryFor, cleanTitle, descriptionFor, entries, entryByPath, relatedEntries } from '../../tools';
 
@@ -54,8 +55,11 @@ export default async function ToolPage({ params }: PageProps) {
           <div className="tool-grid">
             {related.map((item) => (
               <Link key={item.path} className="tool-card" href={item.path}>
-                <strong>{cleanTitle(item.title)}</strong>
-                <p>{descriptionFor(item)}</p>
+                <span className="tool-card-icon"><ToolIcon path={item.path} category={categoryFor(item.path)} /></span>
+                <span className="tool-card-copy">
+                  <strong>{cleanTitle(item.title)}</strong>
+                  <p>{descriptionFor(item)}</p>
+                </span>
               </Link>
             ))}
           </div>

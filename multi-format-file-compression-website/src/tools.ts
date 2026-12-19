@@ -86,6 +86,84 @@ export function categoryFor(path: string) {
   return 'Другое';
 }
 
+export const subgroupOrder: string[] = [
+  'Сжатие и конвертация', 'Размер и кадрирование', 'Фон и оформление', 'Цвет и эффекты',
+  'Поворот и форма', 'Текст и распознавание', 'Форматы и служебные файлы', 'Страницы',
+  'Текст и изображения', 'Защита и оформление', 'Конвертация', 'Перевод', 'Проверка и подсчёт',
+  'Преобразование', 'Очистка и замена', 'Оформление и печать', 'Финансы', 'Строительство и ремонт',
+  'Даты и время', 'Математика и техника', 'Транспорт', 'Коды', 'Пароли и идентификаторы',
+  'Ссылки и печать', 'Монтаж', 'Размер и скорость', 'Звук и текст', 'Конвертация и распознавание',
+  'Редактирование', 'Запись и проверка', 'Звук и настройка', 'Файлы и облако', 'Время',
+  'Случайный выбор', 'Устройство и экран', 'ИИ', 'Изображения', 'PDF и документы',
+  'Аудио и видео', 'Текст и интернет', 'Другие темы', 'Другие инструменты'
+];
+
+export function subgroupFor(entry: Entry) {
+  const path = entry.path;
+  const category = categoryFor(path);
+  if (category === 'Изображения') {
+    if (['/compress/image', '/convert/image'].includes(path)) return 'Сжатие и конвертация';
+    if (path.includes('image-to-text')) return 'Текст и распознавание';
+    if (['/edit/image/resize', '/edit/image/crop', '/edit/image/presets', '/edit/image/split'].includes(path)) return 'Размер и кадрирование';
+    if (['/edit/image/remove-background', '/edit/image/overlay', '/edit/image/watermark', '/edit/image/collage', '/edit/image/gif-maker'].includes(path)) return 'Фон и оформление';
+    if (['/edit/image/color-adjustments', '/edit/image/color-picker', '/edit/image/blur', '/edit/image/pixelate'].includes(path)) return 'Цвет и эффекты';
+    if (path === '/edit/image/rotate') return 'Поворот и форма';
+    return 'Форматы и служебные файлы';
+  }
+  if (category === 'PDF') {
+    if (['/compress/pdf', '/convert/document/image-to-pdf', '/convert/document/pdf-to-image'].includes(path)) return 'Сжатие и конвертация';
+    if (['/convert/document/merge-pdf', '/convert/document/pdf-pages', '/edit/document/rotate-pdf', '/edit/document/number-pdf-pages'].includes(path)) return 'Страницы';
+    if (['/convert/document/extract-pdf-images', '/convert/document/ocr-pdf', '/convert/document/pdf-to-text'].includes(path)) return 'Текст и изображения';
+    return 'Защита и оформление';
+  }
+  if (category === 'Документы') return path.startsWith('/translate/') ? 'Перевод' : 'Конвертация';
+  if (category === 'Текст') {
+    if (['/text/length', '/text/check-cyrillic-latin', '/text/find-invisible-symbols', '/text/compare'].includes(path)) return 'Проверка и подсчёт';
+    if (['/text/remove-ai-traces', '/text/remove-symbol', '/text/replace-symbol', '/text/blank-character'].includes(path)) return 'Очистка и замена';
+    if (path === '/text/fancy-text' || path.startsWith('/typing-')) return 'Оформление и печать';
+    return 'Преобразование';
+  }
+  if (category === 'Калькуляторы') {
+    const slug = path.split('/').pop() || '';
+    if (['discount-calculator', 'percent-calculator', 'vat', 'sum-in-words'].includes(slug)) return 'Финансы';
+    if (['brick', 'concrete', 'laminate', 'paint', 'roof', 'screed', 'tile', 'wallpaper'].includes(slug)) return 'Строительство и ремонт';
+    if (['days-between-dates', 'expiration-date', 'sleep', 'time-between-dates'].includes(slug)) return 'Даты и время';
+    if (slug === 'fuel-calculator') return 'Транспорт';
+    return 'Математика и техника';
+  }
+  if (category === 'Генераторы') {
+    if (path.startsWith('/qr-') || path.startsWith('/barcode-')) return 'Коды';
+    if (path.startsWith('/password-generator') || path === '/uuid-generator') return 'Пароли и идентификаторы';
+    return 'Ссылки и печать';
+  }
+  if (category === 'Видео') {
+    if (['/compress/video', '/convert/video'].includes(path)) return 'Сжатие и конвертация';
+    if (path === '/webcam-test') return 'Запись и проверка';
+    if (['/convert/video/extract-audio', '/convert/video/video-to-text', '/edit/video/add-audio', '/edit/video/mute'].includes(path)) return 'Звук и текст';
+    if (['/edit/video/resize', '/edit/video/rotate', '/edit/video/speed-up'].includes(path)) return 'Размер и скорость';
+    return 'Монтаж';
+  }
+  if (category === 'Аудио') {
+    if (['/convert/audio', '/convert/audio/audio-to-text'].includes(path)) return 'Конвертация и распознавание';
+    if (path.startsWith('/edit/audio/')) return 'Редактирование';
+    if (['/voice-recorder', '/microphone-test', '/headphone-test'].includes(path)) return 'Запись и проверка';
+    return 'Звук и настройка';
+  }
+  if (category === 'Блог') {
+    const title = cleanTitle(entry.title).toLowerCase();
+    if (['фото', 'изображ', 'png', 'jpg', 'jpeg', 'webp', 'tiff', 'пиксел', 'exif'].some((word) => title.includes(word))) return 'Изображения';
+    if (['pdf', 'документ', 'word', 'excel'].some((word) => title.includes(word))) return 'PDF и документы';
+    if (['аудио', 'видео', 'mp3', 'flac', 'битрейт', 'частота дискретизации'].some((word) => title.includes(word))) return 'Аудио и видео';
+    if (['текст', 'qr', 'буфер', 'интернет', 'ссылк'].some((word) => title.includes(word))) return 'Текст и интернет';
+    return 'Другие темы';
+  }
+  if (['/archive/extractor', '/cloud-storage', '/share-file'].includes(path)) return 'Файлы и облако';
+  if (['/alarm-clock', '/countdown', '/stopwatch', '/timer'].includes(path)) return 'Время';
+  if (path.startsWith('/random-') || ['/auction', '/dice-roller'].includes(path)) return 'Случайный выбор';
+  if (path === '/ai') return 'ИИ';
+  return 'Устройство и экран';
+}
+
 const descriptions: Record<string, string> = {
   '/ai': 'Чат с нейросетями в браузере.',
   '/compress/image': 'Укажите нужный размер файла в килобайтах и формат результата.',

@@ -1,6 +1,7 @@
 import '@fontsource-variable/manrope';
 import './globals.css';
 import './tools.css';
+import './catalog-icons.css';
 import Link from 'next/link';
 
 export const metadata = {
