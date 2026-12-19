@@ -44,3 +44,20 @@
   .catalog-sidebar nav { flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
   .catalog-sidebar button { flex: 0 0 auto; width: auto; }
 }
+
+/* Neutralize legacy global nav and link rules inside the catalog. */
+.shell-main { width: min(1400px, 95%); }
+.catalog-shell { grid-template-columns: 280px minmax(0, 1fr); gap: 34px; }
+.catalog-sidebar nav { margin: 0; width: 100%; min-width: 0; }
+.catalog-sidebar button { grid-template-columns: minmax(0, 1fr) 34px; gap: 10px; }
+.catalog-nav-label > span { white-space: normal; overflow: visible; text-overflow: clip; }
+.catalog-sidebar strong { min-width: 0; width: 34px; }
+.tool-card > span { color: inherit; font-size: inherit; font-weight: inherit; letter-spacing: normal; text-transform: none; }
+.tool-card-copy strong, .tool-card-copy p { overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .catalog-shell { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .catalog-sidebar { position: static; width: 100%; min-width: 0; overflow: hidden; }
+  .catalog-sidebar nav { flex-direction: row; overflow-x: auto; overflow-y: hidden; padding-bottom: 4px; }
+  .catalog-sidebar button { flex: 0 0 auto; width: auto; grid-template-columns: auto auto; }
+  .catalog-nav-label > span { white-space: nowrap; }
+}
