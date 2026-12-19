@@ -2,7 +2,27 @@ import catalog from './catalog.json';
 
 export type Entry = { path: string; title: string };
 
-export const entries = catalog as Entry[];
+const rawEntries = catalog as Entry[];
+
+function isConsolidatedDuplicate(path: string) {
+  if (/^\/compress\/image\/.+/.test(path)) return true;
+  if (/^\/convert\/(audio|video|image)\/.+/.test(path)) {
+    return !/(ocr|to-text|extract-audio)/.test(path);
+  }
+  return false;
+}
+
+const titleOverrides: Record<string, string> = {
+  '/compress/image': 'Сжать фото до нужного размера',
+  '/compress/video': 'Сжать видео до нужного размера',
+  '/convert/audio': 'Конвертировать аудио',
+  '/convert/image': 'Конвертировать изображения',
+  '/convert/video': 'Конвертировать видео'
+};
+
+export const entries = rawEntries
+  .filter((entry) => !isConsolidatedDuplicate(entry.path))
+  .map((entry) => titleOverrides[entry.path] ? { ...entry, title: titleOverrides[entry.path] } : entry);
 
 export function cleanTitle(title: string) {
   return title.replaceAll('Wertigo', 'Легко').trim();
@@ -23,7 +43,10 @@ export function categoryFor(path: string) {
   return 'Другие инструменты';
 }
 
-export const categories = Array.from(new Set(entries.map((entry) => categoryFor(entry.path))));
+const categoryOrder = ['Изображения', 'PDF и документы', 'Текст', 'Калькуляторы', 'Генераторы', 'Видео', 'Аудио', 'Время и устройство', 'Файлы', 'ИИ', 'Другие инструменты', 'Блог'];
+
+export const categories = Array.from(new Set(entries.map((entry) => categoryFor(entry.path))))
+  .sort((a, b) => categoryOrder.indexOf(a) - categoryOrder.indexOf(b));
 
 export function entryByPath(path: string) {
   return entries.find((entry) => entry.path === path);

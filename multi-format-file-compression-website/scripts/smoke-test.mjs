@@ -34,7 +34,11 @@ const health = await fetch(base + '/api/health');
 assert.equal(health.status, 200);
 pass('health');
 
-const catalog = JSON.parse(await readFile('src/catalog.json', 'utf8'));
+const catalog = JSON.parse(await readFile('src/catalog.json', 'utf8')).filter((entry) => {
+  if (/^\/compress\/image\/.+/.test(entry.path)) return false;
+  if (/^\/convert\/(audio|video|image)\/.+/.test(entry.path)) return /(ocr|to-text|extract-audio)/.test(entry.path);
+  return true;
+});
 let cursor = 0;
 const pageFailures = [];
 async function pageWorker() {
