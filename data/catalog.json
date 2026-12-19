@@ -1,0 +1,1990 @@
+[
+  {
+    "path": "/",
+    "title": "Wertigo | онлайн-инструменты для файлов, текста и повседневных задач"
+  },
+  {
+    "path": "/ai",
+    "title": "Чат с нейросетями без VPN — ChatGPT, Claude, Gemini"
+  },
+  {
+    "path": "/alarm-clock",
+    "title": "Будильник онлайн со звуком и несколькими сигналами"
+  },
+  {
+    "path": "/archive/extractor",
+    "title": "Разархиватор онлайн: распаковать ZIP, RAR, 7z без загрузки"
+  },
+  {
+    "path": "/auction",
+    "title": "Аукцион с колесом онлайн — лоты, ставки и таймер"
+  },
+  {
+    "path": "/barcode-check",
+    "title": "Проверить штрих-код онлайн: страна и контрольная цифра"
+  },
+  {
+    "path": "/barcode-country",
+    "title": "Штрих-коды стран: таблица префиксов"
+  },
+  {
+    "path": "/barcode-generator",
+    "title": "Генератор штрих-кодов онлайн бесплатно: EAN-13, Code 128"
+  },
+  {
+    "path": "/barcode-scanner",
+    "title": "Сканер штрихкодов онлайн по фото и камере"
+  },
+  {
+    "path": "/blog",
+    "title": "Блог Wertigo: гайды по изображениям, PDF и тексту"
+  },
+  {
+    "path": "/blog/300-dpi-chto-eto",
+    "title": "300 DPI: что это и сколько пикселей нужно для печати"
+  },
+  {
+    "path": "/blog/aac-chto-eto",
+    "title": "AAC: что это за формат и чем отличается от MP3"
+  },
+  {
+    "path": "/blog/av1-chto-eto",
+    "title": "Кодек AV1: что это и почему видео не открывается"
+  },
+  {
+    "path": "/blog/bitreyt-audio-chto-eto",
+    "title": "Что такое битрейт аудио и какой выбрать"
+  },
+  {
+    "path": "/blog/bitreyt-video-chto-eto",
+    "title": "Что такое битрейт видео и какой выбрать"
+  },
+  {
+    "path": "/blog/chastota-diskretizacii-chto-eto",
+    "title": "Что такое частота дискретизации звука"
+  },
+  {
+    "path": "/blog/chem-otkryt-tiff",
+    "title": "Чем открыть TIFF на компьютере и телефоне"
+  },
+  {
+    "path": "/blog/chto-takoe-bufer-obmena",
+    "title": "Что такое буфер обмена и как открыть его историю в Windows"
+  },
+  {
+    "path": "/blog/chto-takoe-oblachnoe-hranilishche",
+    "title": "Что такое облачное хранилище и чем оно отличается от резервной копии"
+  },
+  {
+    "path": "/blog/chto-takoe-piksel",
+    "title": "Что такое пиксель: в изображении и на экране"
+  },
+  {
+    "path": "/blog/chto-takoe-qr-kod",
+    "title": "Что такое QR-код и как он работает"
+  },
+  {
+    "path": "/blog/est-li-srok-deystviya-u-qr-koda",
+    "title": "Есть ли срок действия у QR-кода и от чего он зависит"
+  },
+  {
+    "path": "/blog/exif-chto-eto",
+    "title": "EXIF: что это и какие данные хранятся в фото"
+  },
+  {
+    "path": "/blog/flac-ili-mp3-chto-luchshe",
+    "title": "FLAC или MP3: что лучше выбрать"
+  },
+  {
+    "path": "/blog/format-a4",
+    "title": "Формат бумаги А4: размер в миллиметрах и сантиметрах"
+  },
+  {
+    "path": "/blog/format-i-rasshirenie-fayla",
+    "title": "Что такое формат и расширение файла"
+  },
+  {
+    "path": "/blog/fps-chto-eto",
+    "title": "Что такое FPS и сколько кадров выбрать"
+  },
+  {
+    "path": "/blog/full-hd-chto-eto",
+    "title": "Full HD: что это и какое разрешение"
+  },
+  {
+    "path": "/blog/gif-chto-eto",
+    "title": "GIF: что это за формат и когда его выбирать"
+  },
+  {
+    "path": "/blog/glubina-cveta-chto-eto",
+    "title": "Что такое глубина цвета: 8, 10, 24 и 32 бита"
+  },
+  {
+    "path": "/blog/h264-chto-eto",
+    "title": "H.264: что это за формат и кодек"
+  },
+  {
+    "path": "/blog/hdr-chto-eto",
+    "title": "HDR: что это и когда он нужен"
+  },
+  {
+    "path": "/blog/hevc-h265-chto-eto",
+    "title": "H.265&#x2F;HEVC: что это и почему видео не открывается"
+  },
+  {
+    "path": "/blog/ico-chto-eto",
+    "title": "ICO: что это за формат и чем отличается от favicon"
+  },
+  {
+    "path": "/blog/jfif-chto-eto-za-format",
+    "title": "JFIF: что это за формат и как конвертировать в JPG"
+  },
+  {
+    "path": "/blog/jpg-i-jpeg-v-chem-raznica",
+    "title": "JPG и JPEG: в чем разница"
+  },
+  {
+    "path": "/blog/jpg-ili-png-chto-luchshe-vybrat",
+    "title": "JPG или PNG: что лучше выбрать"
+  },
+  {
+    "path": "/blog/json-chto-eto",
+    "title": "JSON: что это за формат и как открыть файл"
+  },
+  {
+    "path": "/blog/kak-nastroit-gitaru",
+    "title": "Как настроить гитару новичку: строй и три способа"
+  },
+  {
+    "path": "/blog/kak-otpravit-bolshoy-fayl",
+    "title": "Как отправить большой файл: по почте, ссылкой и в мессенджере"
+  },
+  {
+    "path": "/blog/kak-otpravit-foto-bez-poteri-kachestva",
+    "title": "Как отправить фото без потери качества"
+  },
+  {
+    "path": "/blog/kak-pridumat-nadezhnyy-parol",
+    "title": "Как придумать надёжный пароль"
+  },
+  {
+    "path": "/blog/kak-proverit-qr-kod-na-bezopasnost",
+    "title": "Как проверить QR-код на безопасность"
+  },
+  {
+    "path": "/blog/kak-sdelat-skrinshot-na-kompyutere",
+    "title": "Как сделать скриншот на компьютере в Windows 10 и 11"
+  },
+  {
+    "path": "/blog/kirillica-i-latinica",
+    "title": "Кириллица и латиница: какие это буквы и как их отличить"
+  },
+  {
+    "path": "/blog/kodek-chto-eto",
+    "title": "Что такое кодек и почему видео не открывается"
+  },
+  {
+    "path": "/blog/m4a-chto-eto",
+    "title": "M4A: что это за формат и чем отличается от AAC и MP3"
+  },
+  {
+    "path": "/blog/maska-podseti-chto-eto",
+    "title": "Маска подсети: что это и как её понять"
+  },
+  {
+    "path": "/blog/megapiksel-chto-eto",
+    "title": "Что такое мегапиксель и сколько мегапикселей нужно"
+  },
+  {
+    "path": "/blog/mkv-chto-eto",
+    "title": "MKV: что это и чем отличается от MP4"
+  },
+  {
+    "path": "/blog/mono-ili-stereo",
+    "title": "Моно или стерео: что лучше выбрать"
+  },
+  {
+    "path": "/blog/mov-chto-eto",
+    "title": "MOV: что это за формат и когда нужен MP4"
+  },
+  {
+    "path": "/blog/mp4-chto-eto",
+    "title": "MP4: что это за формат и почему два MP4 отличаются"
+  },
+  {
+    "path": "/blog/nerazryvnyy-probel",
+    "title": "Неразрывный пробел: что это и как поставить"
+  },
+  {
+    "path": "/blog/ogg-chto-eto",
+    "title": "OGG: что это за формат и чем открыть файл"
+  },
+  {
+    "path": "/blog/pdf-a-chto-eto-za-format",
+    "title": "PDF&#x2F;A: что это за формат и зачем он нужен"
+  },
+  {
+    "path": "/blog/pdf-chto-eto",
+    "title": "PDF: что это за формат простыми словами"
+  },
+  {
+    "path": "/blog/pochemu-foto-razmytoe",
+    "title": "Почему фото получилось размытым и что исправить"
+  },
+  {
+    "path": "/blog/pochemu-foto-s-iphone-ne-otkryvayutsya",
+    "title": "Фото с айфона не открываются: как открыть HEIC"
+  },
+  {
+    "path": "/blog/pochemu-ne-otkryvaetsya-video",
+    "title": "Почему не открывается видео и что делать"
+  },
+  {
+    "path": "/blog/pochemu-ne-rabotaet-mikrofon",
+    "title": "Почему не работает микрофон и что делать"
+  },
+  {
+    "path": "/blog/pochemu-tormozit-video",
+    "title": "Почему тормозит видео и что делать"
+  },
+  {
+    "path": "/blog/pochemu-video-perevernuto",
+    "title": "Почему видео перевёрнуто и как выбрать правильный поворот"
+  },
+  {
+    "path": "/blog/rastrovaya-i-vektornaya-grafika-otlichiya",
+    "title": "Растровая и векторная графика: отличия"
+  },
+  {
+    "path": "/blog/razreshenie-izobrazheniya-chto-eto",
+    "title": "Что такое разрешение изображения и как его изменить"
+  },
+  {
+    "path": "/blog/rgb-i-cmyk-v-chem-raznica",
+    "title": "RGB и CMYK: в чём разница и что выбрать"
+  },
+  {
+    "path": "/blog/shtrihkod-ean-13-chto-oznachayut-cifry",
+    "title": "Штрихкод EAN-13: что означают цифры"
+  },
+  {
+    "path": "/blog/skan-dokumenta-na-telefone",
+    "title": "Как отсканировать бумажный документ телефоном на iPhone и Android"
+  },
+  {
+    "path": "/blog/skolko-megabayt-v-gigabayte",
+    "title": "Сколько мегабайт в гигабайте и почему бывает 1000 и 1024"
+  },
+  {
+    "path": "/blog/sootnoshenie-storon-izobrazheniya",
+    "title": "Соотношение сторон изображения: что это и какое выбрать"
+  },
+  {
+    "path": "/blog/srednyaya-skorost-pechati",
+    "title": "Средняя скорость печати и слепой метод: нормы и как научиться"
+  },
+  {
+    "path": "/blog/srgb-chto-eto",
+    "title": "sRGB: что это и почему меняются цвета"
+  },
+  {
+    "path": "/blog/svg-chto-eto-za-format",
+    "title": "SVG: что это за формат, чем открыть и когда использовать"
+  },
+  {
+    "path": "/blog/utm-metki-chto-eto",
+    "title": "UTM-метки: что это и из чего состоят"
+  },
+  {
+    "path": "/blog/uuid-chto-eto",
+    "title": "UUID: что это и зачем нужен"
+  },
+  {
+    "path": "/blog/uyazvimost-php2shell",
+    "title": "Уязвимость PHP2Shell в PHP: как проверить и защитить сайт"
+  },
+  {
+    "path": "/blog/wav-chto-eto",
+    "title": "WAV: что это за формат и почему файл много весит"
+  },
+  {
+    "path": "/blog/webm-chto-eto",
+    "title": "WebM: что это за формат и почему он не везде открывается"
+  },
+  {
+    "path": "/blog/webp-chto-eto-za-format",
+    "title": "WebP: что это за формат, чем открыть и как конвертировать"
+  },
+  {
+    "path": "/blog/zalipayut-klavishi-chto-delat",
+    "title": "Залипают клавиши или печатаются две буквы: что делать"
+  },
+  {
+    "path": "/calculators/brick",
+    "title": "Калькулятор кирпича для стен и объёма кладки"
+  },
+  {
+    "path": "/calculators/concrete",
+    "title": "Калькулятор бетона: расчёт объёма в м³"
+  },
+  {
+    "path": "/calculators/days-between-dates",
+    "title": "Калькулятор дней между датами, посчитать количество дней"
+  },
+  {
+    "path": "/calculators/discount-calculator",
+    "title": "Калькулятор скидок онлайн: цена со скидкой и процент"
+  },
+  {
+    "path": "/calculators/expiration-date",
+    "title": "Калькулятор срока годности онлайн: остаток в днях и процентах"
+  },
+  {
+    "path": "/calculators/fraction-calculator",
+    "title": "Калькулятор дробей онлайн с решением"
+  },
+  {
+    "path": "/calculators/fuel-calculator",
+    "title": "Калькулятор расхода топлива на 100 км и на поездку"
+  },
+  {
+    "path": "/calculators/function-graph",
+    "title": "Построить график функции онлайн: y = f(x)"
+  },
+  {
+    "path": "/calculators/ip-subnet",
+    "title": "Калькулятор подсетей IPv4, IP-адрес и маска CIDR"
+  },
+  {
+    "path": "/calculators/laminate",
+    "title": "Калькулятор ламината: упаковки и схема укладки"
+  },
+  {
+    "path": "/calculators/matrix-determinant",
+    "title": "Определитель матрицы онлайн — калькулятор с решением"
+  },
+  {
+    "path": "/calculators/paint",
+    "title": "Калькулятор расхода краски для стен и потолка"
+  },
+  {
+    "path": "/calculators/percent-calculator",
+    "title": "Калькулятор процентов онлайн: от числа, доля и изменение"
+  },
+  {
+    "path": "/calculators/quadratic-equation",
+    "title": "Калькулятор квадратных уравнений онлайн с решением"
+  },
+  {
+    "path": "/calculators/resistor-color-code",
+    "title": "Калькулятор резисторов по цветам, маркировка 4 и 5 полос"
+  },
+  {
+    "path": "/calculators/roof",
+    "title": "Калькулятор кровли: площадь скатов и материал"
+  },
+  {
+    "path": "/calculators/screed",
+    "title": "Калькулятор стяжки пола: объём и мешки смеси"
+  },
+  {
+    "path": "/calculators/sleep",
+    "title": "Калькулятор сна онлайн — во сколько лечь и встать"
+  },
+  {
+    "path": "/calculators/sum-in-words",
+    "title": "Сумма прописью онлайн — рубли, копейки и НДС"
+  },
+  {
+    "path": "/calculators/sum-numbers",
+    "title": "Посчитать сумму чисел онлайн"
+  },
+  {
+    "path": "/calculators/tile",
+    "title": "Калькулятор плитки на пол, стены и затирки"
+  },
+  {
+    "path": "/calculators/time-between-dates",
+    "title": "Калькулятор времени между датами, часы и минуты"
+  },
+  {
+    "path": "/calculators/triangle",
+    "title": "Калькулятор треугольника онлайн: стороны, углы, площадь"
+  },
+  {
+    "path": "/calculators/vat",
+    "title": "Калькулятор НДС онлайн — начислить или выделить"
+  },
+  {
+    "path": "/calculators/wallpaper",
+    "title": "Калькулятор обоев на комнату с раппортом"
+  },
+  {
+    "path": "/cloud-storage",
+    "title": "Облачное хранилище файлов и папок"
+  },
+  {
+    "path": "/compass",
+    "title": "Компас онлайн — определить стороны света на телефоне"
+  },
+  {
+    "path": "/compass/qibla",
+    "title": "Кибла онлайн — направление киблы для намаза по компасу"
+  },
+  {
+    "path": "/compress/image",
+    "title": "Сжать фото онлайн — уменьшить размер изображения"
+  },
+  {
+    "path": "/compress/image/gif",
+    "title": "Сжать GIF онлайн — уменьшить размер GIF-файла"
+  },
+  {
+    "path": "/compress/image/jpg",
+    "title": "Сжать JPG и JPEG онлайн — уменьшить размер файла"
+  },
+  {
+    "path": "/compress/image/png",
+    "title": "Сжать PNG онлайн - уменьшить размер PNG файла"
+  },
+  {
+    "path": "/compress/image/png/bez-poteri-kachestva",
+    "title": "Сжать PNG без потери качества онлайн"
+  },
+  {
+    "path": "/compress/image/reduce-quality",
+    "title": "Понизить качество фото онлайн и сделать фото хуже"
+  },
+  {
+    "path": "/compress/image/tiff",
+    "title": "Сжать TIFF онлайн - уменьшить размер TIF и TIFF"
+  },
+  {
+    "path": "/compress/image/to-100kb",
+    "title": "Сжать фото до 100 КБ онлайн"
+  },
+  {
+    "path": "/compress/image/to-10mb",
+    "title": "Сжать фото до 10 МБ онлайн"
+  },
+  {
+    "path": "/compress/image/to-1mb",
+    "title": "Сжать фото до 1 МБ онлайн"
+  },
+  {
+    "path": "/compress/image/to-200kb",
+    "title": "Сжать фото до 200 КБ онлайн"
+  },
+  {
+    "path": "/compress/image/to-2mb",
+    "title": "Сжать фото до 2 МБ онлайн"
+  },
+  {
+    "path": "/compress/image/to-300kb",
+    "title": "Сжать фото до 300 КБ онлайн"
+  },
+  {
+    "path": "/compress/image/to-3mb",
+    "title": "Сжать фото до 3 МБ онлайн"
+  },
+  {
+    "path": "/compress/image/to-500kb",
+    "title": "Сжать фото до 500 КБ онлайн"
+  },
+  {
+    "path": "/compress/image/to-5mb",
+    "title": "Сжать фото до 5 МБ онлайн"
+  },
+  {
+    "path": "/compress/image/webp",
+    "title": "Сжать WEBP онлайн - уменьшить размер WebP файла"
+  },
+  {
+    "path": "/compress/image/without-quality-loss",
+    "title": "Сжать фото без потери качества онлайн"
+  },
+  {
+    "path": "/compress/pdf",
+    "title": "Сжать PDF онлайн — уменьшить размер PDF"
+  },
+  {
+    "path": "/compress/video",
+    "title": "Сжать видео онлайн — уменьшить размер видео"
+  },
+  {
+    "path": "/convert/audio",
+    "title": "Конвертировать аудио онлайн"
+  },
+  {
+    "path": "/convert/audio/aac-to-flac",
+    "title": "Конвертировать AAC в FLAC онлайн"
+  },
+  {
+    "path": "/convert/audio/aac-to-m4a",
+    "title": "Конвертировать AAC в M4A онлайн"
+  },
+  {
+    "path": "/convert/audio/aac-to-mp3",
+    "title": "Конвертировать AAC в MP3 онлайн"
+  },
+  {
+    "path": "/convert/audio/aac-to-ogg",
+    "title": "Конвертировать AAC в OGG онлайн"
+  },
+  {
+    "path": "/convert/audio/aac-to-wav",
+    "title": "Конвертировать AAC в WAV онлайн"
+  },
+  {
+    "path": "/convert/audio/audio-to-text",
+    "title": "Аудио в текст онлайн бесплатно — расшифровка"
+  },
+  {
+    "path": "/convert/audio/flac-to-aac",
+    "title": "Конвертировать FLAC в AAC онлайн"
+  },
+  {
+    "path": "/convert/audio/flac-to-m4a",
+    "title": "Конвертировать FLAC в M4A онлайн"
+  },
+  {
+    "path": "/convert/audio/flac-to-mp3",
+    "title": "Конвертировать FLAC в MP3 онлайн"
+  },
+  {
+    "path": "/convert/audio/flac-to-ogg",
+    "title": "Конвертировать FLAC в OGG онлайн"
+  },
+  {
+    "path": "/convert/audio/flac-to-wav",
+    "title": "Конвертировать FLAC в WAV онлайн"
+  },
+  {
+    "path": "/convert/audio/m4a-to-aac",
+    "title": "Конвертировать M4A в AAC онлайн"
+  },
+  {
+    "path": "/convert/audio/m4a-to-flac",
+    "title": "Конвертировать M4A в FLAC онлайн"
+  },
+  {
+    "path": "/convert/audio/m4a-to-mp3",
+    "title": "Конвертировать M4A в MP3 онлайн"
+  },
+  {
+    "path": "/convert/audio/m4a-to-ogg",
+    "title": "Конвертировать M4A в OGG онлайн"
+  },
+  {
+    "path": "/convert/audio/m4a-to-wav",
+    "title": "Конвертировать M4A в WAV онлайн"
+  },
+  {
+    "path": "/convert/audio/mp3-to-aac",
+    "title": "Конвертировать MP3 в AAC онлайн"
+  },
+  {
+    "path": "/convert/audio/mp3-to-flac",
+    "title": "Конвертировать MP3 в FLAC онлайн"
+  },
+  {
+    "path": "/convert/audio/mp3-to-m4a",
+    "title": "Конвертировать MP3 в M4A онлайн"
+  },
+  {
+    "path": "/convert/audio/mp3-to-ogg",
+    "title": "Конвертировать MP3 в OGG онлайн"
+  },
+  {
+    "path": "/convert/audio/mp3-to-wav",
+    "title": "Конвертировать MP3 в WAV онлайн"
+  },
+  {
+    "path": "/convert/audio/ogg-to-aac",
+    "title": "Конвертировать OGG в AAC онлайн"
+  },
+  {
+    "path": "/convert/audio/ogg-to-flac",
+    "title": "Конвертировать OGG в FLAC онлайн"
+  },
+  {
+    "path": "/convert/audio/ogg-to-m4a",
+    "title": "Конвертировать OGG в M4A онлайн"
+  },
+  {
+    "path": "/convert/audio/ogg-to-mp3",
+    "title": "Конвертировать OGG в MP3 онлайн"
+  },
+  {
+    "path": "/convert/audio/ogg-to-wav",
+    "title": "Конвертировать OGG в WAV онлайн"
+  },
+  {
+    "path": "/convert/audio/wav-to-aac",
+    "title": "Конвертировать WAV в AAC онлайн"
+  },
+  {
+    "path": "/convert/audio/wav-to-flac",
+    "title": "Конвертировать WAV в FLAC онлайн"
+  },
+  {
+    "path": "/convert/audio/wav-to-m4a",
+    "title": "Конвертировать WAV в M4A онлайн"
+  },
+  {
+    "path": "/convert/audio/wav-to-mp3",
+    "title": "Конвертировать WAV в MP3 онлайн"
+  },
+  {
+    "path": "/convert/audio/wav-to-ogg",
+    "title": "Конвертировать WAV в OGG онлайн"
+  },
+  {
+    "path": "/convert/document/delete-pdf-pages",
+    "title": "Удалить страницы из PDF и ПДФ онлайн"
+  },
+  {
+    "path": "/convert/document/excel-to-pdf",
+    "title": "Excel в PDF онлайн — перевести эксель в пдф"
+  },
+  {
+    "path": "/convert/document/extract-pdf-images",
+    "title": "Извлечь изображения из PDF онлайн"
+  },
+  {
+    "path": "/convert/document/extract-pdf-pages",
+    "title": "Извлечь страницы из PDF онлайн"
+  },
+  {
+    "path": "/convert/document/image-to-pdf",
+    "title": "Сделать PDF из фото и картинок онлайн"
+  },
+  {
+    "path": "/convert/document/image-to-pdf/na-iphone",
+    "title": "Сделать ПДФ-файл из фото на айфоне онлайн"
+  },
+  {
+    "path": "/convert/document/image-to-pdf/obedinit-foto",
+    "title": "Объединить фото в один PDF онлайн"
+  },
+  {
+    "path": "/convert/document/jfif-to-pdf",
+    "title": "Конвертировать JFIF в PDF онлайн"
+  },
+  {
+    "path": "/convert/document/jpg-to-pdf",
+    "title": "Конвертировать JPG в PDF онлайн — PDF из фото"
+  },
+  {
+    "path": "/convert/document/jpg-to-pdf/obedinit",
+    "title": "Объединить JPG в один PDF онлайн"
+  },
+  {
+    "path": "/convert/document/merge-pdf",
+    "title": "Объединить PDF и ПДФ файлы в один онлайн"
+  },
+  {
+    "path": "/convert/document/merge-pdf/dokumenty",
+    "title": "Объединить документы PDF в один файл онлайн"
+  },
+  {
+    "path": "/convert/document/merge-pdf/na-iphone",
+    "title": "Объединить PDF файлы на айфоне онлайн"
+  },
+  {
+    "path": "/convert/document/merge-pdf/na-kompyutere",
+    "title": "Объединить PDF файлы на компьютере онлайн"
+  },
+  {
+    "path": "/convert/document/merge-pdf/stranitsy",
+    "title": "Объединить страницы и листы PDF онлайн"
+  },
+  {
+    "path": "/convert/document/ocr-pdf",
+    "title": "Сделать PDF с поиском по тексту онлайн бесплатно"
+  },
+  {
+    "path": "/convert/document/pdf-to-gif",
+    "title": "Конвертировать PDF в GIF онлайн"
+  },
+  {
+    "path": "/convert/document/pdf-to-heic",
+    "title": "Конвертировать PDF в HEIC онлайн"
+  },
+  {
+    "path": "/convert/document/pdf-to-image",
+    "title": "PDF в картинку онлайн: JPG, PNG, WEBP, HEIC, GIF, TIFF"
+  },
+  {
+    "path": "/convert/document/pdf-to-jpg",
+    "title": "Конвертировать PDF в JPG&#x2F;JPEG онлайн"
+  },
+  {
+    "path": "/convert/document/pdf-to-png",
+    "title": "Конвертировать PDF в PNG&#x2F;ПНГ онлайн"
+  },
+  {
+    "path": "/convert/document/pdf-to-text",
+    "title": "PDF в текст онлайн бесплатно — распознать скан"
+  },
+  {
+    "path": "/convert/document/pdf-to-tiff",
+    "title": "Конвертировать PDF в TIFF&#x2F;ТИФФ онлайн"
+  },
+  {
+    "path": "/convert/document/pdf-to-webp",
+    "title": "Конвертировать PDF в WEBP онлайн"
+  },
+  {
+    "path": "/convert/document/png-to-pdf",
+    "title": "Конвертировать PNG в PDF онлайн"
+  },
+  {
+    "path": "/convert/document/powerpoint-to-pdf",
+    "title": "PowerPoint в PDF онлайн — презентацию в PDF"
+  },
+  {
+    "path": "/convert/document/protect-pdf",
+    "title": "Запаролить PDF онлайн и поставить пароль на ПДФ"
+  },
+  {
+    "path": "/convert/document/reorder-pdf-pages",
+    "title": "Упорядочить страницы ПДФ онлайн"
+  },
+  {
+    "path": "/convert/document/scan-to-pdf",
+    "title": "Скан в PDF онлайн: сделать PDF из сканов"
+  },
+  {
+    "path": "/convert/document/split-pdf",
+    "title": "Разделить PDF на страницы онлайн"
+  },
+  {
+    "path": "/convert/document/unlock-pdf",
+    "title": "Разблокировать PDF онлайн и снять пароль с ПДФ"
+  },
+  {
+    "path": "/convert/document/webp-to-pdf",
+    "title": "Конвертировать WEBP в PDF онлайн"
+  },
+  {
+    "path": "/convert/document/word-to-pdf",
+    "title": "Word в PDF онлайн — перевести ворд в пдф"
+  },
+  {
+    "path": "/convert/image",
+    "title": "Изменить формат фото онлайн - конвертер изображений"
+  },
+  {
+    "path": "/convert/image/avif-to-gif",
+    "title": "Конвертировать AVIF в GIF онлайн"
+  },
+  {
+    "path": "/convert/image/avif-to-heic",
+    "title": "Конвертировать AVIF в HEIC онлайн"
+  },
+  {
+    "path": "/convert/image/avif-to-ico",
+    "title": "Конвертировать AVIF в ICO онлайн"
+  },
+  {
+    "path": "/convert/image/avif-to-jfif",
+    "title": "Конвертировать AVIF в JFIF онлайн"
+  },
+  {
+    "path": "/convert/image/avif-to-jpg",
+    "title": "Конвертировать AVIF в JPG онлайн"
+  },
+  {
+    "path": "/convert/image/avif-to-jpg/chem-otkryt",
+    "title": "Чем открыть AVIF: конвертировать файл в JPG онлайн"
+  },
+  {
+    "path": "/convert/image/avif-to-png",
+    "title": "Конвертировать AVIF в PNG онлайн"
+  },
+  {
+    "path": "/convert/image/avif-to-svg",
+    "title": "Конвертировать AVIF в SVG онлайн"
+  },
+  {
+    "path": "/convert/image/avif-to-tiff",
+    "title": "Конвертировать AVIF в TIFF онлайн"
+  },
+  {
+    "path": "/convert/image/avif-to-webp",
+    "title": "Конвертировать AVIF в WEBP онлайн"
+  },
+  {
+    "path": "/convert/image/gif-to-avif",
+    "title": "Конвертировать GIF в AVIF онлайн"
+  },
+  {
+    "path": "/convert/image/gif-to-heic",
+    "title": "Конвертировать GIF в HEIC онлайн"
+  },
+  {
+    "path": "/convert/image/gif-to-ico",
+    "title": "Конвертировать GIF в ICO онлайн"
+  },
+  {
+    "path": "/convert/image/gif-to-jfif",
+    "title": "Конвертировать GIF в JFIF онлайн"
+  },
+  {
+    "path": "/convert/image/gif-to-jpg",
+    "title": "Конвертировать GIF в JPG онлайн"
+  },
+  {
+    "path": "/convert/image/gif-to-png",
+    "title": "Конвертировать GIF в PNG онлайн"
+  },
+  {
+    "path": "/convert/image/gif-to-svg",
+    "title": "Конвертировать GIF в SVG онлайн"
+  },
+  {
+    "path": "/convert/image/gif-to-tiff",
+    "title": "Конвертировать GIF в TIFF онлайн"
+  },
+  {
+    "path": "/convert/image/gif-to-webp",
+    "title": "Конвертировать GIF в WEBP онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-avif",
+    "title": "Конвертировать HEIC в AVIF онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-gif",
+    "title": "Конвертировать HEIC в GIF онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-ico",
+    "title": "Конвертировать HEIC в ICO онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-jfif",
+    "title": "Конвертировать HEIC в JFIF онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-jpg",
+    "title": "Конвертировать HEIC в JPG&#x2F;JPEG онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-jpg/bez-poteri-kachestva",
+    "title": "HEIC в JPG с высоким качеством: как проверить фото"
+  },
+  {
+    "path": "/convert/image/heic-to-jpg/na-iphone",
+    "title": "Как перевести HEIC в JPG на iPhone онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-jpg/na-kompyutere",
+    "title": "Как перевести HEIC в JPG на компьютере онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-png",
+    "title": "Конвертировать HEIC в PNG онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-svg",
+    "title": "Конвертировать HEIC в SVG онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-tiff",
+    "title": "Конвертировать HEIC в TIFF онлайн"
+  },
+  {
+    "path": "/convert/image/heic-to-webp",
+    "title": "Конвертировать HEIC в WEBP онлайн"
+  },
+  {
+    "path": "/convert/image/ico-to-avif",
+    "title": "Конвертировать ICO в AVIF онлайн"
+  },
+  {
+    "path": "/convert/image/ico-to-gif",
+    "title": "Конвертировать ICO в GIF онлайн"
+  },
+  {
+    "path": "/convert/image/ico-to-heic",
+    "title": "Конвертировать ICO в HEIC онлайн"
+  },
+  {
+    "path": "/convert/image/ico-to-jfif",
+    "title": "Конвертировать ICO в JFIF онлайн"
+  },
+  {
+    "path": "/convert/image/ico-to-jpg",
+    "title": "Конвертировать ICO в JPG онлайн"
+  },
+  {
+    "path": "/convert/image/ico-to-png",
+    "title": "Конвертировать ICO в PNG онлайн"
+  },
+  {
+    "path": "/convert/image/ico-to-svg",
+    "title": "Конвертировать ICO в SVG онлайн"
+  },
+  {
+    "path": "/convert/image/ico-to-tiff",
+    "title": "Конвертировать ICO в TIFF онлайн"
+  },
+  {
+    "path": "/convert/image/ico-to-webp",
+    "title": "Конвертировать ICO в WEBP онлайн"
+  },
+  {
+    "path": "/convert/image/image-to-text",
+    "title": "Распознать текст с картинки и фото онлайн бесплатно"
+  },
+  {
+    "path": "/convert/image/jfif-to-avif",
+    "title": "Конвертировать JFIF в AVIF онлайн"
+  },
+  {
+    "path": "/convert/image/jfif-to-gif",
+    "title": "Конвертировать JFIF в GIF онлайн"
+  },
+  {
+    "path": "/convert/image/jfif-to-heic",
+    "title": "Конвертировать JFIF в HEIC онлайн"
+  },
+  {
+    "path": "/convert/image/jfif-to-ico",
+    "title": "Конвертировать JFIF в ICO онлайн"
+  },
+  {
+    "path": "/convert/image/jfif-to-jpg",
+    "title": "Конвертировать JFIF в JPG&#x2F;JPEG онлайн"
+  },
+  {
+    "path": "/convert/image/jfif-to-png",
+    "title": "Конвертировать JFIF в PNG онлайн"
+  },
+  {
+    "path": "/convert/image/jfif-to-svg",
+    "title": "Конвертировать JFIF в SVG онлайн"
+  },
+  {
+    "path": "/convert/image/jfif-to-tiff",
+    "title": "Конвертировать JFIF в TIFF онлайн"
+  },
+  {
+    "path": "/convert/image/jfif-to-webp",
+    "title": "Конвертировать JFIF в WEBP онлайн"
+  },
+  {
+    "path": "/convert/image/jpg-to-avif",
+    "title": "Конвертировать JPG в AVIF онлайн"
+  },
+  {
+    "path": "/convert/image/jpg-to-gif",
+    "title": "Конвертировать JPG в GIF онлайн"
+  },
+  {
+    "path": "/convert/image/jpg-to-heic",
+    "title": "Конвертировать JPG в HEIC онлайн"
+  },
+  {
+    "path": "/convert/image/jpg-to-ico",
+    "title": "Конвертировать JPG в ICO онлайн"
+  },
+  {
+    "path": "/convert/image/jpg-to-jfif",
+    "title": "Конвертировать JPG в JFIF онлайн"
+  },
+  {
+    "path": "/convert/image/jpg-to-png",
+    "title": "Конвертировать JPG в PNG онлайн"
+  },
+  {
+    "path": "/convert/image/jpg-to-svg",
+    "title": "Конвертировать JPG в SVG онлайн"
+  },
+  {
+    "path": "/convert/image/jpg-to-tiff",
+    "title": "Конвертировать JPG в TIFF онлайн"
+  },
+  {
+    "path": "/convert/image/jpg-to-webp",
+    "title": "Конвертировать JPG в WEBP онлайн"
+  },
+  {
+    "path": "/convert/image/png-to-avif",
+    "title": "Конвертировать PNG в AVIF онлайн"
+  },
+  {
+    "path": "/convert/image/png-to-gif",
+    "title": "Конвертировать PNG в GIF онлайн"
+  },
+  {
+    "path": "/convert/image/png-to-heic",
+    "title": "Конвертировать PNG в HEIC онлайн"
+  },
+  {
+    "path": "/convert/image/png-to-ico",
+    "title": "Конвертировать PNG в ICO онлайн — favicon и иконки"
+  },
+  {
+    "path": "/convert/image/png-to-jfif",
+    "title": "Конвертировать PNG в JFIF онлайн"
+  },
+  {
+    "path": "/convert/image/png-to-jpg",
+    "title": "Конвертировать PNG в JPG&#x2F;JPEG онлайн"
+  },
+  {
+    "path": "/convert/image/png-to-jpg/bez-poteri-kachestva",
+    "title": "PNG в JPG без потери качества: что изменится"
+  },
+  {
+    "path": "/convert/image/png-to-jpg/pereimenovat",
+    "title": "Переименовать PNG в JPG: как правильно сменить формат"
+  },
+  {
+    "path": "/convert/image/png-to-svg",
+    "title": "Конвертировать PNG в SVG онлайн"
+  },
+  {
+    "path": "/convert/image/png-to-tiff",
+    "title": "Конвертировать PNG в TIFF онлайн"
+  },
+  {
+    "path": "/convert/image/png-to-webp",
+    "title": "Конвертировать PNG в WEBP онлайн"
+  },
+  {
+    "path": "/convert/image/svg-to-avif",
+    "title": "Конвертировать SVG в AVIF онлайн"
+  },
+  {
+    "path": "/convert/image/svg-to-gif",
+    "title": "Конвертировать SVG в GIF онлайн"
+  },
+  {
+    "path": "/convert/image/svg-to-heic",
+    "title": "Конвертировать SVG в HEIC онлайн"
+  },
+  {
+    "path": "/convert/image/svg-to-ico",
+    "title": "Конвертировать SVG в ICO онлайн — favicon и иконки"
+  },
+  {
+    "path": "/convert/image/svg-to-jfif",
+    "title": "Конвертировать SVG в JFIF онлайн"
+  },
+  {
+    "path": "/convert/image/svg-to-jpg",
+    "title": "Конвертировать SVG в JPG онлайн"
+  },
+  {
+    "path": "/convert/image/svg-to-png",
+    "title": "Конвертировать SVG в PNG онлайн"
+  },
+  {
+    "path": "/convert/image/svg-to-tiff",
+    "title": "Конвертировать SVG в TIFF онлайн"
+  },
+  {
+    "path": "/convert/image/svg-to-webp",
+    "title": "Конвертировать SVG в WEBP онлайн"
+  },
+  {
+    "path": "/convert/image/tiff-to-avif",
+    "title": "Конвертировать TIFF в AVIF онлайн"
+  },
+  {
+    "path": "/convert/image/tiff-to-gif",
+    "title": "Конвертировать TIFF в GIF онлайн"
+  },
+  {
+    "path": "/convert/image/tiff-to-heic",
+    "title": "Конвертировать TIFF в HEIC онлайн"
+  },
+  {
+    "path": "/convert/image/tiff-to-ico",
+    "title": "Конвертировать TIFF в ICO онлайн"
+  },
+  {
+    "path": "/convert/image/tiff-to-jfif",
+    "title": "Конвертировать TIFF в JFIF онлайн"
+  },
+  {
+    "path": "/convert/image/tiff-to-jpg",
+    "title": "Конвертировать TIFF в JPG онлайн"
+  },
+  {
+    "path": "/convert/image/tiff-to-png",
+    "title": "Конвертировать TIFF в PNG онлайн"
+  },
+  {
+    "path": "/convert/image/tiff-to-svg",
+    "title": "Конвертировать TIFF в SVG онлайн"
+  },
+  {
+    "path": "/convert/image/tiff-to-webp",
+    "title": "Конвертировать TIFF в WEBP онлайн"
+  },
+  {
+    "path": "/convert/image/webp-to-avif",
+    "title": "Конвертировать WEBP в AVIF онлайн"
+  },
+  {
+    "path": "/convert/image/webp-to-gif",
+    "title": "Конвертировать WEBP в GIF онлайн"
+  },
+  {
+    "path": "/convert/image/webp-to-heic",
+    "title": "Конвертировать WEBP в HEIC онлайн"
+  },
+  {
+    "path": "/convert/image/webp-to-ico",
+    "title": "Конвертировать WEBP в ICO онлайн"
+  },
+  {
+    "path": "/convert/image/webp-to-jfif",
+    "title": "Конвертировать WEBP в JFIF онлайн"
+  },
+  {
+    "path": "/convert/image/webp-to-jpg",
+    "title": "Конвертировать WEBP в JPG&#x2F;JPEG онлайн"
+  },
+  {
+    "path": "/convert/image/webp-to-jpg/kak-sohranit",
+    "title": "Как сохранить WEBP в JPG из браузера"
+  },
+  {
+    "path": "/convert/image/webp-to-jpg/yandex-browser-webp-document",
+    "title": "WEBP document в Яндекс Браузере — как получить JPG"
+  },
+  {
+    "path": "/convert/image/webp-to-png",
+    "title": "Конвертировать WEBP в PNG онлайн"
+  },
+  {
+    "path": "/convert/image/webp-to-svg",
+    "title": "Конвертировать WEBP в SVG онлайн"
+  },
+  {
+    "path": "/convert/image/webp-to-tiff",
+    "title": "Конвертировать WEBP в TIFF онлайн"
+  },
+  {
+    "path": "/convert/video",
+    "title": "Конвертировать видео онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-aac",
+    "title": "Конвертировать AVI в AAC онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-flac",
+    "title": "Конвертировать AVI в FLAC онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-m4a",
+    "title": "Конвертировать AVI в M4A онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-mkv",
+    "title": "Конвертировать AVI в MKV онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-mov",
+    "title": "Конвертировать AVI в MOV онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-mp3",
+    "title": "Конвертировать AVI в MP3 онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-mp4",
+    "title": "Конвертировать AVI в MP4 онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-ogg",
+    "title": "Конвертировать AVI в OGG онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-wav",
+    "title": "Конвертировать AVI в WAV онлайн"
+  },
+  {
+    "path": "/convert/video/avi-to-webm",
+    "title": "Конвертировать AVI в WEBM онлайн"
+  },
+  {
+    "path": "/convert/video/extract-audio",
+    "title": "Извлечь звук из видео онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-aac",
+    "title": "Конвертировать MKV в AAC онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-avi",
+    "title": "Конвертировать MKV в AVI онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-flac",
+    "title": "Конвертировать MKV в FLAC онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-m4a",
+    "title": "Конвертировать MKV в M4A онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-mov",
+    "title": "Конвертировать MKV в MOV онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-mp3",
+    "title": "Конвертировать MKV в MP3 онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-mp4",
+    "title": "Конвертировать MKV в MP4 онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-ogg",
+    "title": "Конвертировать MKV в OGG онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-wav",
+    "title": "Конвертировать MKV в WAV онлайн"
+  },
+  {
+    "path": "/convert/video/mkv-to-webm",
+    "title": "Конвертировать MKV в WEBM онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-aac",
+    "title": "Конвертировать MOV в AAC онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-avi",
+    "title": "Конвертировать MOV в AVI онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-flac",
+    "title": "Конвертировать MOV в FLAC онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-m4a",
+    "title": "Конвертировать MOV в M4A онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-mkv",
+    "title": "Конвертировать MOV в MKV онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-mp3",
+    "title": "Конвертировать MOV в MP3 онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-mp4",
+    "title": "Конвертировать MOV в MP4 онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-ogg",
+    "title": "Конвертировать MOV в OGG онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-wav",
+    "title": "Конвертировать MOV в WAV онлайн"
+  },
+  {
+    "path": "/convert/video/mov-to-webm",
+    "title": "Конвертировать MOV в WEBM онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-aac",
+    "title": "Конвертировать MP4 в AAC онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-avi",
+    "title": "Конвертировать MP4 в AVI онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-flac",
+    "title": "Конвертировать MP4 в FLAC онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-h264",
+    "title": "Конвертировать MP4 в H.264 онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-m4a",
+    "title": "Конвертировать MP4 в M4A онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-mkv",
+    "title": "Конвертировать MP4 в MKV онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-mov",
+    "title": "Конвертировать MP4 в MOV онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-mp3",
+    "title": "Конвертировать MP4 в MP3 онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-ogg",
+    "title": "Конвертировать MP4 в OGG онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-wav",
+    "title": "Конвертировать MP4 в WAV онлайн"
+  },
+  {
+    "path": "/convert/video/mp4-to-webm",
+    "title": "Конвертировать MP4 в WEBM онлайн"
+  },
+  {
+    "path": "/convert/video/video-to-text",
+    "title": "Видео в текст онлайн бесплатно — транскрибация"
+  },
+  {
+    "path": "/convert/video/webm-to-aac",
+    "title": "Конвертировать WEBM в AAC онлайн"
+  },
+  {
+    "path": "/convert/video/webm-to-avi",
+    "title": "Конвертировать WEBM в AVI онлайн"
+  },
+  {
+    "path": "/convert/video/webm-to-flac",
+    "title": "Конвертировать WEBM в FLAC онлайн"
+  },
+  {
+    "path": "/convert/video/webm-to-m4a",
+    "title": "Конвертировать WEBM в M4A онлайн"
+  },
+  {
+    "path": "/convert/video/webm-to-mkv",
+    "title": "Конвертировать WEBM в MKV онлайн"
+  },
+  {
+    "path": "/convert/video/webm-to-mov",
+    "title": "Конвертировать WEBM в MOV онлайн"
+  },
+  {
+    "path": "/convert/video/webm-to-mp3",
+    "title": "Конвертировать WEBM в MP3 онлайн"
+  },
+  {
+    "path": "/convert/video/webm-to-mp4",
+    "title": "Конвертировать WEBM в MP4 онлайн"
+  },
+  {
+    "path": "/convert/video/webm-to-ogg",
+    "title": "Конвертировать WEBM в OGG онлайн"
+  },
+  {
+    "path": "/convert/video/webm-to-wav",
+    "title": "Конвертировать WEBM в WAV онлайн"
+  },
+  {
+    "path": "/countdown",
+    "title": "Обратный отсчёт до даты онлайн — сколько дней осталось"
+  },
+  {
+    "path": "/countdown/birthday",
+    "title": "Сколько дней до дня рождения — обратный отсчёт онлайн"
+  },
+  {
+    "path": "/countdown/new-year",
+    "title": "Сколько дней до Нового года 2027 — обратный отсчёт онлайн"
+  },
+  {
+    "path": "/countdown/summer",
+    "title": "Сколько дней до лета 2027 — обратный отсчёт онлайн"
+  },
+  {
+    "path": "/countdown/winter",
+    "title": "Сколько дней до зимы 2027 — обратный отсчёт онлайн"
+  },
+  {
+    "path": "/dead-pixel-test",
+    "title": "Проверка монитора на битые пиксели онлайн"
+  },
+  {
+    "path": "/dice-roller",
+    "title": "Бросить кубик онлайн — один или несколько кубиков"
+  },
+  {
+    "path": "/edit/audio/change-speed",
+    "title": "Изменить скорость аудио, ускорить звук онлайн"
+  },
+  {
+    "path": "/edit/audio/change-volume",
+    "title": "Изменить громкость аудио онлайн"
+  },
+  {
+    "path": "/edit/audio/merge",
+    "title": "Объединить аудио онлайн, склеить MP3"
+  },
+  {
+    "path": "/edit/audio/trim",
+    "title": "Обрезать песню или аудио онлайн"
+  },
+  {
+    "path": "/edit/document/number-pdf-pages",
+    "title": "Добавить номера страниц в PDF онлайн"
+  },
+  {
+    "path": "/edit/document/rotate-pdf",
+    "title": "Повернуть PDF онлайн и сохранить"
+  },
+  {
+    "path": "/edit/document/watermark-pdf",
+    "title": "Добавить водяной знак на PDF онлайн"
+  },
+  {
+    "path": "/edit/image/belyy-fon-na-foto",
+    "title": "Сделать белый фон на фото онлайн бесплатно"
+  },
+  {
+    "path": "/edit/image/black-and-white",
+    "title": "Сделать фото черно-белым онлайн"
+  },
+  {
+    "path": "/edit/image/blur",
+    "title": "Размыть фото онлайн: блюр и выделенная область"
+  },
+  {
+    "path": "/edit/image/blur/litso",
+    "title": "Заблюрить лицо на фото онлайн вручную"
+  },
+  {
+    "path": "/edit/image/blur/tekst",
+    "title": "Замазать текст на фото онлайн размытием"
+  },
+  {
+    "path": "/edit/image/brightness",
+    "title": "Осветлить или затемнить фото онлайн"
+  },
+  {
+    "path": "/edit/image/collage",
+    "title": "Сделать коллаж из фото онлайн"
+  },
+  {
+    "path": "/edit/image/color-adjustments",
+    "title": "Настроить цвет фото онлайн: контраст и насыщенность"
+  },
+  {
+    "path": "/edit/image/color-picker",
+    "title": "Определить цвет по фото пипеткой онлайн"
+  },
+  {
+    "path": "/edit/image/crop",
+    "title": "Обрезать фото онлайн: кадрировать изображение"
+  },
+  {
+    "path": "/edit/image/crop/3-na-4",
+    "title": "Обрезать фото 3 на 4 онлайн и 35x45"
+  },
+  {
+    "path": "/edit/image/crop/po-krugu",
+    "title": "Обрезать фото по кругу онлайн"
+  },
+  {
+    "path": "/edit/image/foto-dlya-avito",
+    "title": "Размер фото для Авито: формат и подготовка онлайн"
+  },
+  {
+    "path": "/edit/image/foto-dlya-marketpleysov",
+    "title": "Фото для маркетплейсов: размеры WB, Ozon, Маркета и Авито"
+  },
+  {
+    "path": "/edit/image/foto-dlya-ozon",
+    "title": "Размер фото для Ozon: 3:4, 900×1200 для карточки товара"
+  },
+  {
+    "path": "/edit/image/foto-dlya-wildberries",
+    "title": "Размер фото для WB и Вайлдберриз: 3:4, 1800×2400 и 900×1200"
+  },
+  {
+    "path": "/edit/image/foto-dlya-yandex-marketa",
+    "title": "Фото для Яндекс Маркета: размер 3:4 и требования к карточке"
+  },
+  {
+    "path": "/edit/image/foto-na-dokumenty",
+    "title": "Фото на документы онлайн — паспорт, 3×4 и печать"
+  },
+  {
+    "path": "/edit/image/foto-tovara-na-belom-fone",
+    "title": "Фото товара на белом фоне онлайн: для WB, Ozon и Авито"
+  },
+  {
+    "path": "/edit/image/gif-maker",
+    "title": "Сделать гифку онлайн из фото и картинок"
+  },
+  {
+    "path": "/edit/image/kartinki-dlya-yandex-direkta",
+    "title": "Картинки для Яндекс Директа: размеры, пропорции и вес"
+  },
+  {
+    "path": "/edit/image/make-square",
+    "title": "Сделать фото квадратным онлайн"
+  },
+  {
+    "path": "/edit/image/mirror",
+    "title": "Отзеркалить фото онлайн"
+  },
+  {
+    "path": "/edit/image/oblozhka-vk",
+    "title": "Размер обложки ВК: подготовить обложку сообщества онлайн"
+  },
+  {
+    "path": "/edit/image/overlay",
+    "title": "Наложить фото на фото онлайн бесплатно"
+  },
+  {
+    "path": "/edit/image/pixelate",
+    "title": "Пикселизировать фото онлайн с предпросмотром"
+  },
+  {
+    "path": "/edit/image/prevyu-dlya-youtube",
+    "title": "Размер превью для YouTube: 3840×2160 и Shorts"
+  },
+  {
+    "path": "/edit/image/razmer-avatarki-max",
+    "title": "Размер аватарки в MAX: квадрат 500×500 для профиля и канала"
+  },
+  {
+    "path": "/edit/image/razmer-avatarki-telegram",
+    "title": "Размер аватарки в Телеграм: 800×800 для профиля и канала"
+  },
+  {
+    "path": "/edit/image/razmer-avatarki-vk",
+    "title": "Размер аватарки ВК: 400×400 для группы и профиля"
+  },
+  {
+    "path": "/edit/image/razmer-foto-dlya-posta-vk",
+    "title": "Размер фото для поста ВК: пропорции 2:3, 4:5, 1:1 и 16:9"
+  },
+  {
+    "path": "/edit/image/razmer-foto-dlya-storis",
+    "title": "Размер фото для сторис: 1080×1920, 9:16"
+  },
+  {
+    "path": "/edit/image/remove-background",
+    "title": "Удалить фон с фото и картинки онлайн бесплатно"
+  },
+  {
+    "path": "/edit/image/remove-metadata",
+    "title": "Удалить метаданные с фото онлайн"
+  },
+  {
+    "path": "/edit/image/resize",
+    "title": "Изменить размер фото онлайн в пикселях и процентах"
+  },
+  {
+    "path": "/edit/image/resize/izmenit-razreshenie",
+    "title": "Изменить разрешение фото онлайн и настроить DPI"
+  },
+  {
+    "path": "/edit/image/resize/izmenit-sootnoshenie-storon",
+    "title": "Изменить соотношение сторон фото онлайн"
+  },
+  {
+    "path": "/edit/image/rotate",
+    "title": "Повернуть фото онлайн"
+  },
+  {
+    "path": "/edit/image/rounded-corners",
+    "title": "Скруглить углы фото онлайн"
+  },
+  {
+    "path": "/edit/image/shapka-dlya-youtube",
+    "title": "Размер шапки для YouTube: 2560×1440 и безопасная зона"
+  },
+  {
+    "path": "/edit/image/sharpen",
+    "title": "Увеличить резкость фото онлайн"
+  },
+  {
+    "path": "/edit/image/split",
+    "title": "Разрезать картинку и фото на части онлайн"
+  },
+  {
+    "path": "/edit/image/watermark",
+    "title": "Наложить водяной знак или логотип на фото"
+  },
+  {
+    "path": "/edit/video/add-audio",
+    "title": "Наложить музыку на видео онлайн бесплатно"
+  },
+  {
+    "path": "/edit/video/crop",
+    "title": "Кадрировать видео онлайн, обрезать по краям"
+  },
+  {
+    "path": "/edit/video/extract-frame",
+    "title": "Вырезать кадр из видео онлайн в PNG или JPG"
+  },
+  {
+    "path": "/edit/video/merge",
+    "title": "Объединить и склеить видео онлайн бесплатно"
+  },
+  {
+    "path": "/edit/video/mute",
+    "title": "Убрать звук из видео онлайн"
+  },
+  {
+    "path": "/edit/video/resize",
+    "title": "Изменить размер видео онлайн в пикселях"
+  },
+  {
+    "path": "/edit/video/rotate",
+    "title": "Повернуть видео онлайн"
+  },
+  {
+    "path": "/edit/video/slow-down",
+    "title": "Замедлить видео онлайн"
+  },
+  {
+    "path": "/edit/video/speed-up",
+    "title": "Ускорить видео онлайн"
+  },
+  {
+    "path": "/edit/video/trim",
+    "title": "Обрезать видео онлайн"
+  },
+  {
+    "path": "/favicon-generator",
+    "title": "Создать favicon для сайта онлайн"
+  },
+  {
+    "path": "/gamepad-test",
+    "title": "Проверка геймпада онлайн — тест кнопок и стиков"
+  },
+  {
+    "path": "/guitar-tuner",
+    "title": "Тюнер для гитары онлайн, настройка через микрофон"
+  },
+  {
+    "path": "/headphone-test",
+    "title": "Проверка наушников и динамиков онлайн — левый и правый канал"
+  },
+  {
+    "path": "/keyboard-test",
+    "title": "Проверка клавиатуры онлайн — тест клавиш на нажатие и залипание"
+  },
+  {
+    "path": "/microphone-test",
+    "title": "Проверка микрофона онлайн с записью и прослушиванием"
+  },
+  {
+    "path": "/mouse-test",
+    "title": "Проверка мыши онлайн — кнопки, колесо и двойной клик"
+  },
+  {
+    "path": "/my-ip",
+    "title": "Мой IP-адрес: узнать свой IP онлайн"
+  },
+  {
+    "path": "/password-generator",
+    "title": "Сгенерировать пароль онлайн"
+  },
+  {
+    "path": "/password-generator/10-symbols",
+    "title": "Сгенерировать пароль 10 символов онлайн"
+  },
+  {
+    "path": "/password-generator/12-symbols",
+    "title": "Сгенерировать пароль 12 символов онлайн"
+  },
+  {
+    "path": "/password-generator/16-symbols",
+    "title": "Сгенерировать пароль 16 символов онлайн"
+  },
+  {
+    "path": "/password-generator/8-symbols",
+    "title": "Сгенерировать пароль 8 символов онлайн"
+  },
+  {
+    "path": "/password-generator/digits",
+    "title": "Сгенерировать пароль из цифр онлайн"
+  },
+  {
+    "path": "/password-generator/for-email",
+    "title": "Сгенерировать пароль для почты онлайн"
+  },
+  {
+    "path": "/password-generator/for-gosuslugi",
+    "title": "Сгенерировать пароль для Госуслуг онлайн"
+  },
+  {
+    "path": "/password-generator/for-vk",
+    "title": "Сгенерировать пароль для ВК онлайн"
+  },
+  {
+    "path": "/password-generator/for-wifi",
+    "title": "Сгенерировать пароль для Wi-Fi онлайн"
+  },
+  {
+    "path": "/password-generator/latin-letters",
+    "title": "Создать латинский пароль онлайн"
+  },
+  {
+    "path": "/password-generator/without-repeats",
+    "title": "Пароль без повторяющихся символов онлайн"
+  },
+  {
+    "path": "/printable-paper",
+    "title": "Разлиновка листа А4 онлайн: разлинованный лист для печати"
+  },
+  {
+    "path": "/printable-paper/dots",
+    "title": "Лист в точку А4 для печати: точечная сетка 5 мм"
+  },
+  {
+    "path": "/printable-paper/grid",
+    "title": "Лист в клетку А4 для печати: распечатать онлайн"
+  },
+  {
+    "path": "/printable-paper/lined",
+    "title": "Лист в линейку А4 для печати: распечатать онлайн"
+  },
+  {
+    "path": "/printable-paper/millimeter",
+    "title": "Миллиметровка А4 для печати: распечатать онлайн в PDF"
+  },
+  {
+    "path": "/printable-paper/music",
+    "title": "Нотный лист А4 для печати: распечатать нотный стан"
+  },
+  {
+    "path": "/printable-paper/slanted",
+    "title": "Косая линейка А4 для печати: лист в частую косую линейку"
+  },
+  {
+    "path": "/printable-paper/zebra",
+    "title": "Зебра для письма на А4: распечатать трафарет под лист"
+  },
+  {
+    "path": "/qr-generator",
+    "title": "Генератор QR кодов онлайн: красивый QR бесплатно"
+  },
+  {
+    "path": "/qr-generator/link",
+    "title": "Создать QR код из ссылки онлайн"
+  },
+  {
+    "path": "/qr-generator/logo",
+    "title": "Создать QR код с логотипом онлайн"
+  },
+  {
+    "path": "/qr-generator/payment",
+    "title": "Создать QR код для оплаты по реквизитам"
+  },
+  {
+    "path": "/qr-generator/vcard",
+    "title": "Создать QR-визитку онлайн бесплатно"
+  },
+  {
+    "path": "/qr-generator/wifi",
+    "title": "Сделать QR код для подключения к Wi-Fi"
+  },
+  {
+    "path": "/qr-generator/yandex-reviews",
+    "title": "QR код для отзывов на Яндекс Картах: как сделать"
+  },
+  {
+    "path": "/qr-scanner",
+    "title": "Сканер QR-кода онлайн — камерой и по фото"
+  },
+  {
+    "path": "/random-name-picker",
+    "title": "Рандомайзер имён из списка — выбрать случайное имя"
+  },
+  {
+    "path": "/random-number-generator",
+    "title": "Рандомайзер чисел онлайн, генератор случайных чисел"
+  },
+  {
+    "path": "/random-wheel",
+    "title": "Колесо фортуны онлайн со своими вариантами"
+  },
+  {
+    "path": "/screen-ruler",
+    "title": "Линейка онлайн на экране в см и мм, реальный масштаб"
+  },
+  {
+    "path": "/share-file",
+    "title": "Загрузить файл и получить ссылку онлайн"
+  },
+  {
+    "path": "/share-photo",
+    "title": "Загрузить фото и получить ссылку онлайн"
+  },
+  {
+    "path": "/speaker-cleaner",
+    "title": "Звук для очистки динамика от воды и пыли онлайн"
+  },
+  {
+    "path": "/stopwatch",
+    "title": "Запустить секундомер онлайн, время с кругами"
+  },
+  {
+    "path": "/text/blank-character",
+    "title": "Пустой символ скопировать онлайн"
+  },
+  {
+    "path": "/text/case-converter",
+    "title": "Конвертер регистра текста онлайн"
+  },
+  {
+    "path": "/text/case-converter/lowercase",
+    "title": "Перевести текст в нижний регистр онлайн"
+  },
+  {
+    "path": "/text/case-converter/uppercase",
+    "title": "Перевести текст в верхний регистр онлайн"
+  },
+  {
+    "path": "/text/check-cyrillic-latin",
+    "title": "Проверить кириллицу и латиницу онлайн"
+  },
+  {
+    "path": "/text/compare",
+    "title": "Сравнить два текста онлайн"
+  },
+  {
+    "path": "/text/compare/spiski",
+    "title": "Сравнить списки онлайн и найти отличия"
+  },
+  {
+    "path": "/text/fancy-text",
+    "title": "Красивый шрифт онлайн для ника — скопировать"
+  },
+  {
+    "path": "/text/fancy-text/symbols",
+    "title": "Символы для ника — красивые знаки и рамки"
+  },
+  {
+    "path": "/text/find-invisible-symbols",
+    "title": "Найти и удалить невидимые символы онлайн"
+  },
+  {
+    "path": "/text/json-formatter",
+    "title": "JSON formatter и parser онлайн"
+  },
+  {
+    "path": "/text/keyboard-layout-converter",
+    "title": "Поменять раскладку текста онлайн"
+  },
+  {
+    "path": "/text/length",
+    "title": "Счётчик слов и символов онлайн"
+  },
+  {
+    "path": "/text/length/opredelennyy-simvol",
+    "title": "Посчитать определенный символ в тексте онлайн"
+  },
+  {
+    "path": "/text/morse-translator",
+    "title": "Переводчик азбуки Морзе онлайн, текст и звук"
+  },
+  {
+    "path": "/text/remove-ai-traces",
+    "title": "Убрать следы ИИ из текста онлайн"
+  },
+  {
+    "path": "/text/remove-symbol",
+    "title": "Удалить символы из текста онлайн"
+  },
+  {
+    "path": "/text/replace-symbol",
+    "title": "Заменить символы в тексте онлайн"
+  },
+  {
+    "path": "/text/replace-symbol/space-to-comma",
+    "title": "Заменить пробелы на запятые онлайн"
+  },
+  {
+    "path": "/text/reverse",
+    "title": "Перевернуть текст онлайн задом наперёд"
+  },
+  {
+    "path": "/text/transliteration",
+    "title": "Сделать транслитерацию с русского на латиницу"
+  },
+  {
+    "path": "/text/url-encoder-decoder",
+    "title": "Кодировщик и декодер URL онлайн"
+  },
+  {
+    "path": "/thanks",
+    "title": "Поддержать Wertigo: донат, соцсети и отзывы"
+  },
+  {
+    "path": "/timer",
+    "title": "Таймер онлайн со звуком и несколькими отсчётами"
+  },
+  {
+    "path": "/tone-generator",
+    "title": "Генератор звуковой частоты онлайн"
+  },
+  {
+    "path": "/tools",
+    "title": "Онлайн-инструменты Wertigo: конвертеры, PDF, текст и другое"
+  },
+  {
+    "path": "/translate/document",
+    "title": "Переводчик документов онлайн с ИИ — PDF, Word, Excel, PowerPoint"
+  },
+  {
+    "path": "/translate/excel",
+    "title": "Перевести таблицу Excel (XLSX) онлайн с сохранением формул"
+  },
+  {
+    "path": "/translate/pdf",
+    "title": "Перевести PDF на русский и другие языки онлайн — ИИ-переводчик"
+  },
+  {
+    "path": "/translate/powerpoint",
+    "title": "Перевести презентацию PowerPoint (PPTX) онлайн с сохранением дизайна"
+  },
+  {
+    "path": "/translate/word",
+    "title": "Перевести документ Word (DOCX) онлайн с сохранением форматирования"
+  },
+  {
+    "path": "/typing-speed-test",
+    "title": "Тест скорости печати онлайн — скорость набора текста"
+  },
+  {
+    "path": "/typing-trainer",
+    "title": "Клавиатурный тренажёр онлайн — тренажёр слепой печати"
+  },
+  {
+    "path": "/utm-builder",
+    "title": "Генератор UTM-меток онлайн, создание ссылок для рекламы"
+  },
+  {
+    "path": "/uuid-generator",
+    "title": "Генератор UUID онлайн, UUID v4 списком и в TXT"
+  },
+  {
+    "path": "/voice-recorder",
+    "title": "Диктофон онлайн с записью голоса и скачиванием"
+  },
+  {
+    "path": "/webcam-test",
+    "title": "Проверка веб-камеры онлайн с разрешением и FPS"
+  },
+  {
+    "path": "/white-noise",
+    "title": "Белый шум слушать онлайн для сна и новорожденных"
+  },
+  {
+    "path": "/white-screen",
+    "title": "Белый экран — белый фон на весь экран и фонарик онлайн"
+  }
+]

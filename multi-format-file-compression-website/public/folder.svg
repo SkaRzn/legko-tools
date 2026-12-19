@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 166" fill="none">
+<defs>
+<linearGradient id="back" x2="0.3" y2="1"><stop stop-color="#669eff"/><stop offset="1" stop-color="#1743d3"/></linearGradient>
+<linearGradient id="front" x1=".42" y1="0" x2=".55" y2="1"><stop stop-color="#78baff"/><stop offset=".48" stop-color="#498aff"/><stop offset="1" stop-color="#2460f6"/></linearGradient>
+<linearGradient id="red" x2=".55" y2="1"><stop stop-color="#ff9991"/><stop offset=".4" stop-color="#ff6061"/><stop offset="1" stop-color="#e42e42"/></linearGradient>
+<linearGradient id="green" x2=".35" y2="1"><stop stop-color="#70e4b2"/><stop offset="1" stop-color="#09ae78"/></linearGradient>
+<linearGradient id="violet" x2=".25" y2="1"><stop stop-color="#c199ff"/><stop offset="1" stop-color="#7339e9"/></linearGradient>
+<filter id="blur" x="-60%" width="220%" y="-200%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="shadow" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#092885" flood-opacity=".24"/></filter>
+<path id="face" d="M52 88 Q50 76 63 76 H112 Q118 76 124 71 L130 66 Q135 62 142 62 H198 Q210 62 208 75 L199 132 Q197 145 185 145 H75 Q63 145 61 132Z"/>
+</defs>
+<ellipse cx="130" cy="146" rx="77" ry="5" fill="#476de1" opacity=".23" filter="url(#blur)"/>
+<path d="M60 125L54 55Q53 42 65 42H108L126 54H197Q207 54 206 66L199 127Z" fill="url(#back)"/>
+<g filter="url(#shadow)"><g transform="translate(98 8) rotate(3 32 36)"><rect width="64" height="77" rx="10" fill="url(#green)" stroke="#afffe1"/><circle cx="44" cy="19" r="6" fill="white"/><path d="M9 48L23 28Q26 24 29 28L39 41L44 36Q47 33 50 37L56 46V53H9Z" fill="white"/></g>
+<g transform="translate(62 26) rotate(-15 29 35)"><path d="M0 10Q0 0 10 0H41L59 18V62Q59 71 50 71H9Q0 71 0 62Z" fill="url(#red)" stroke="#ffafa5"/><path d="M40 0V11Q40 19 48 19H59Z" fill="#ffc1ba"/><text x="29" y="42" font-size="19" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" fill="white">PDF</text></g>
+<g transform="translate(148 25) rotate(14 29 34)"><rect width="60" height="69" rx="10" fill="url(#violet)" stroke="#dec2ff"/><path d="M24 15 Q20 13 20 18V37Q20 42 25 39L41 30Q46 27 41 24Z" fill="white"/></g></g>
+<use href="#face" fill="#2158eb" y="3"/><use href="#face" fill="url(#front)" stroke="#a1d8ff" stroke-width="1.6"/>
+<path d="M58 84Q58 80 65 80H109" stroke="white" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+<g fill="#639cff"><path d="M39 31Q40 42 50 43Q40 44 39 55Q37 44 27 43Q37 42 39 31M224 78Q226 91 238 93Q226 94 224 107Q222 95 210 93Q222 91 224 78"/><circle cx="36" cy="102" r="3.5" opacity=".6"/><circle cx="176" cy="10" r="2.6"/><circle cx="222" cy="60" r="2"/></g><path d="M214 27L220 17M222 35L234 30M29 77L17 73M32 68L26 61" stroke="#91baff" stroke-linecap="round" stroke-width="4"/></svg>

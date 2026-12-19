@@ -1,0 +1,12 @@
+**/node_modules/
+**/.next/
+**/.legko-data/
+**/.smoke-fixtures/
+**/*.traineddata
+**/tsconfig.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
