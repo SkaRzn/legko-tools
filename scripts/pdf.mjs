@@ -16,6 +16,7 @@ const quality = [76, 48, 28][level];
 const side = [2050, 1350, 980][level];
 const efficientBytesPerPixel = [0.34, 0.2, 0.13][level];
 sharp.cache(false);
+let imageNumber = 0;
 
 async function optimizeImage(obj) {
   if (!obj.isStream() || obj.get('Subtype').toString() !== '/Image') return;
@@ -26,6 +27,8 @@ async function optimizeImage(obj) {
   if (length < 6000 || pixels > maxPixels || pixels < 4096 || obj.get('BitsPerComponent').asNumber() === 1) return;
   const alreadyEfficient = length / pixels <= efficientBytesPerPixel;
   if (alreadyEfficient && (Math.max(w, h) <= side || !obj.get('SMask').isNull())) return;
+  imageNumber++;
+  console.error('PDF image ' + imageNumber + ' ' + w + 'x' + h);
   const image = doc.loadImage(obj);
   let pix, rgb;
   try {
@@ -51,6 +54,7 @@ async function optimizeImage(obj) {
 }
 
 const count = doc.countObjects();
+console.error('PDF objects 0/' + count);
 for (let id=1;id<count;id++) {
   const obj = doc.newIndirect(id);
   try { await optimizeImage(obj); } catch { /* Keep unsupported image encodings intact. */ }

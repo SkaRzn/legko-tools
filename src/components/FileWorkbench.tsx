@@ -195,13 +195,54 @@ export default function FileWorkbench({ path }: { path: string }) {
   };
   const processOne = async (selected: File[]) => {
     const form = new FormData();
-    form.append('operation', config.operation === 'pdf-pages' ? String(values.mode || 'pdf-extract-pages') : config.operation);
+    const operation = config.operation === 'pdf-pages' ? String(values.mode || 'pdf-extract-pages') : config.operation;
+    form.append('operation', operation);
     form.append('params', JSON.stringify(values));
     selected.forEach((file) => form.append('files', file));
-    const response = await fetch('/api/process', { method: 'POST', body: form });
+    const wantsProgress = operation === 'pdf-compress';
+    const response = await fetch('/api/process', { method: 'POST', headers: wantsProgress ? { 'x-progress-stream': '1' } : undefined, body: form });
     if (!response.ok) {
       const data = await response.json().catch(() => null) as { error?: string } | null;
       throw new Error(data?.error || 'Не удалось обработать файл.');
+    }
+    if (wantsProgress && response.body) {
+      const reader = response.body.getReader();
+      let pending = new Uint8Array(0);
+      const binaryChunks: BlobPart[] = [];
+      let binary = false;
+      let resultName = 'result';
+      let resultType = 'application/pdf';
+      const appendBytes = (left: Uint8Array, right: Uint8Array) => {
+        const joined = new Uint8Array(left.length + right.length);
+        joined.set(left);
+        joined.set(right, left.length);
+        return joined;
+      };
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        if (!value) continue;
+        if (binary) { binaryChunks.push(value); continue; }
+        pending = appendBytes(pending, value);
+        while (!binary) {
+          const newline = pending.indexOf(10);
+          if (newline < 0) break;
+          const line = new TextDecoder().decode(pending.slice(0, newline)).trim();
+          pending = pending.slice(newline + 1);
+          if (line.startsWith('PROGRESS\t')) setStatus(line.slice(9));
+          else if (line.startsWith('ERROR\t')) throw new Error(decodeURIComponent(line.slice(6)));
+          else if (line.startsWith('RESULT\t')) {
+            const parts = line.split('\t');
+            resultName = parts[1] ? decodeURIComponent(parts[1]) : 'result';
+            resultType = parts[2] || resultType;
+            binary = true;
+            if (pending.length) binaryChunks.push(pending);
+            pending = new Uint8Array(0);
+          }
+        }
+      }
+      if (!binary) throw new Error('Не удалось получить результат обработки.');
+      return { blob: new Blob(binaryChunks, { type: resultType }), name: resultName };
     }
     const blob = await response.blob();
     const encoded = response.headers.get('x-filename');
@@ -277,9 +318,9 @@ export default function FileWorkbench({ path }: { path: string }) {
       {picked && <div className='result-box'><pre>{picked}</pre><button type='button' className='btn secondary' onClick={() => navigator.clipboard.writeText(picked)}>Копировать значения</button></div>}
     </> : <>
       {!!config.fields.length && <div className='wb-grid2'>{config.fields.map((field) => <label key={field.id} className='field'><span>{field.label}</span>{field.type === 'select' ? <select value={String(values[field.id] ?? '')} onChange={(event) => updateValue(field.id, event.target.value)}>{(field.options || []).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select> : field.type === 'checkbox' ? <input type='checkbox' checked={Boolean(values[field.id])} onChange={(event) => setValues({ ...values, [field.id]: event.target.checked })} /> : <input type={field.type || 'number'} step={field.step} value={String(values[field.id] ?? '')} onChange={(event) => setValues({ ...values, [field.id]: field.type === 'text' || field.type === 'password' || field.type === 'color' ? event.target.value : event.target.value === '' ? 0 : Number(event.target.value) })} />}</label>)}</div>}
-      <button type='button' className='btn' disabled={working} onClick={process}>{working ? status || 'Обработка' : config.label}</button>
+      <button type='button' className='btn' disabled={working} onClick={process}>{working ? 'Обработка…' : config.label}</button>
     </>}
-    {status && !working && <p>{status}</p>}
+    {status && <p aria-live='polite'>{status}</p>}
     {error && <p className='error-text' role='alert'>{error}</p>}
     {result && <div className='result-box'>
       <strong>{result.name} · {formatSize(result.size)}</strong>

@@ -1,4 +1,4 @@
-import { execFile } from 'node:child_process';
+import { execFile, spawn } from 'node:child_process';
 import { mkdir, mkdtemp, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
@@ -439,11 +439,80 @@ async function extractPdfImages(buffer: Buffer) {
   } finally { doc.destroy?.(); }
   return entries;
 }
-async function pdfOperation(uploads: Upload[], params: Params, operation: string, dir: string) {
+async function pdfCompressStream(upload: Upload, level: number, flatten: boolean, dir: string) {
+  const outputPath = path.join(dir, 'compressed.pdf');
+  const resultName = upload.base + '-compressed.pdf';
+  let child: ReturnType<typeof spawn> | undefined;
+  const stream = new ReadableStream<Uint8Array>({
+    async start(controller) {
+      const encoder = new TextEncoder();
+      const send = (line: string) => { try { controller.enqueue(encoder.encode(line + '\n')); } catch {} };
+      const progress = (message: string) => send('PROGRESS\t' + message.replace(/[\t\r\n]+/g, ' '));
+      let stderrBuffer = '';
+      const handleLine = (raw: string) => {
+        const line = raw.trim();
+        if (!line) return;
+        if (line.startsWith('PDF image ')) {
+          const parts = line.split(' ');
+          progress('Сжатие изображения ' + parts[2] + ' (' + parts[3] + ')');
+          return;
+        }
+        if (line.startsWith('PDF objects ')) {
+          const match = line.match(/PDF objects (\d+)\/(\d+)/);
+          if (match) {
+            const done = Number(match[1]);
+            const total = Math.max(1, Number(match[2]));
+            progress('Проверка PDF: ' + Math.min(100, Math.round(done * 100 / total)) + '%');
+          }
+          return;
+        }
+        if (line === 'Saving optimized PDF') { progress('Сохранение сжатого PDF'); return; }
+        if (line.startsWith('Flattening page ')) progress('Дополнительное сжатие: страница ' + line.slice('Flattening page '.length).replace('/', ' из '));
+      };
+      try {
+        progress('Подготовка PDF');
+        await new Promise<void>((resolve, reject) => {
+          child = spawn(process.execPath, [path.join(process.cwd(), 'scripts/pdf.mjs'), upload.filePath, outputPath, String(level), flatten ? 'yes' : 'no'], { stdio: ['ignore', 'ignore', 'pipe'] });
+          const timer = setTimeout(() => child?.kill(), 600000);
+          child.stderr?.setEncoding('utf8');
+          child.stderr?.on('data', (chunk: string) => {
+            stderrBuffer += chunk;
+            const lines = stderrBuffer.split(/\r?\n/);
+            stderrBuffer = lines.pop() || '';
+            lines.forEach(handleLine);
+          });
+          child.on('error', (error) => { clearTimeout(timer); reject(error); });
+          child.on('close', (code) => {
+            clearTimeout(timer);
+            if (stderrBuffer) handleLine(stderrBuffer);
+            if (code === 0) resolve();
+            else reject(Object.assign(new Error(code === 12 ? 'PDF защищён паролем. Загрузите копию без защиты.' : 'Не удалось сжать PDF. Проверьте файл и параметры.'), { code }));
+          });
+        });
+        progress('Подготовка результата');
+        const data = await readFile(outputPath);
+        send('RESULT\t' + encodeURIComponent(resultName) + '\tapplication/pdf');
+        controller.enqueue(new Uint8Array(data));
+      } catch (error: any) {
+        send('ERROR\t' + encodeURIComponent(error?.message || 'Не удалось сжать PDF.'));
+      } finally {
+        await rm(dir, { recursive: true, force: true, maxRetries: 2 }).catch(() => undefined);
+        try { controller.close(); } catch {}
+      }
+    },
+    cancel() { child?.kill(); }
+  });
+  return new Response(stream, { headers: { 'Content-Type': 'application/octet-stream', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+}
+
+async function pdfOperation(uploads: Upload[], params: Params, operation: string, dir: string, progress = false) {
   const upload = uploads[0];
   if (operation === 'pdf-compress') {
     const outputPath = path.join(dir, 'compressed.pdf');
-    await run(process.execPath, [path.join(process.cwd(), 'scripts/pdf.mjs'), upload.filePath, outputPath, String(pNum(params, 'level', 1)), pBool(params, 'flatten') ? 'yes' : 'no'], { timeout: 600000, maxBuffer: 1024 * 1024 });
+    const levelRaw = Number(params.level);
+    const level = [0, 1, 2].includes(levelRaw) ? levelRaw : 1;
+    if (progress) return pdfCompressStream(upload, level, pBool(params, 'flatten'), dir);
+    await run(process.execPath, [path.join(process.cwd(), 'scripts/pdf.mjs'), upload.filePath, outputPath, String(level), pBool(params, 'flatten') ? 'yes' : 'no'], { timeout: 600000, maxBuffer: 1024 * 1024 });
     return out(await readFile(outputPath), upload.base + '-compressed.pdf');
   }
   if (operation === 'pdf-to-text') return out(Buffer.from(await pdfText(upload.buffer, pStr(params, 'password')), 'utf8'), upload.base + '.txt');
@@ -722,7 +791,12 @@ export async function POST(request: Request) {
     if (operation === 'image-compress') return await compressImage(upload, params);
     if (operation === 'image-edit') return await editImage(uploads, params, dir);
     if (operation === 'favicon') return await favicon(upload, params);
-    if (operation.startsWith('pdf-')) return await pdfOperation(uploads, params, operation, dir);
+    if (operation.startsWith('pdf-')) {
+      const progress = operation === 'pdf-compress' && request.headers.get('x-progress-stream') === '1';
+      const response = await pdfOperation(uploads, params, operation, dir, progress);
+      if (progress) dir = '';
+      return response;
+    }
     if (operation === 'image-to-pdf') return await imagesToPdf(uploads, params);
     if (operation === 'document-to-pdf') {
       if (upload.ext === 'pdf') return out(upload.buffer, upload.name);
