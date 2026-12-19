@@ -18,6 +18,7 @@ const pages = [
   ['convert-image.png', '/convert/image'],
   ['convert-audio.png', '/convert/audio'],
   ['convert-video.png', '/convert/video'],
+  ['image-presets.png', '/edit/image/presets'],
   ['qr-generator.png', '/qr-generator'],
   ['percent-calculator.png', '/calculators/percent-calculator']
 ];

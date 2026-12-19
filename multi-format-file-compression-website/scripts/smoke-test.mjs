@@ -34,11 +34,23 @@ const health = await fetch(base + '/api/health');
 assert.equal(health.status, 200);
 pass('health');
 
-const catalog = JSON.parse(await readFile('src/catalog.json', 'utf8')).filter((entry) => {
-  if (/^\/compress\/image\/.+/.test(entry.path)) return false;
-  if (/^\/convert\/(audio|video|image)\/.+/.test(entry.path)) return /(ocr|to-text|extract-audio)/.test(entry.path);
-  return true;
-});
+const removedExact = new Set(['/barcode-country','/compass/qibla','/share-photo','/typing-speed-test','/white-screen','/convert/document/delete-pdf-pages','/convert/document/excel-to-pdf','/convert/document/extract-pdf-pages','/convert/document/jfif-to-pdf','/convert/document/jpg-to-pdf','/convert/document/pdf-to-gif','/convert/document/pdf-to-heic','/convert/document/pdf-to-jpg','/convert/document/pdf-to-png','/convert/document/pdf-to-tiff','/convert/document/pdf-to-webp','/convert/document/png-to-pdf','/convert/document/powerpoint-to-pdf','/convert/document/reorder-pdf-pages','/convert/document/scan-to-pdf','/convert/document/split-pdf','/convert/document/webp-to-pdf','/convert/document/word-to-pdf','/edit/image/belyy-fon-na-foto','/edit/image/black-and-white','/edit/image/brightness','/edit/image/foto-dlya-avito','/edit/image/foto-dlya-marketpleysov','/edit/image/foto-dlya-ozon','/edit/image/foto-dlya-wildberries','/edit/image/foto-dlya-yandex-marketa','/edit/image/foto-na-dokumenty','/edit/image/foto-tovara-na-belom-fone','/edit/image/kartinki-dlya-yandex-direkta','/edit/image/make-square','/edit/image/mirror','/edit/image/oblozhka-vk','/edit/image/prevyu-dlya-youtube','/edit/image/razmer-avatarki-max','/edit/image/razmer-avatarki-telegram','/edit/image/razmer-avatarki-vk','/edit/image/razmer-foto-dlya-posta-vk','/edit/image/razmer-foto-dlya-storis','/edit/image/rounded-corners','/edit/image/shapka-dlya-youtube','/edit/image/sharpen','/edit/video/slow-down']);
+const catalog = [
+  ...JSON.parse(await readFile('src/catalog.json', 'utf8')).filter((entry) => {
+    if (removedExact.has(entry.path)) return false;
+    if (/^\/compress\/image\/.+/.test(entry.path)) return false;
+    if (/^\/convert\/(audio|video|image)\/.+/.test(entry.path)) return /(ocr|to-text|extract-audio)/.test(entry.path);
+    if (/^\/convert\/document\/(merge-pdf|image-to-pdf|jpg-to-pdf)\/.+/.test(entry.path)) return false;
+    if (/^\/(password-generator|qr-generator|printable-paper|countdown)\/.+/.test(entry.path)) return false;
+    if (/^\/text\/(case-converter|compare|fancy-text|length|replace-symbol)\/.+/.test(entry.path)) return false;
+    if (/^\/edit\/image\/(blur|crop|resize)\/.+/.test(entry.path)) return false;
+    if (/^\/translate\/(word|excel|powerpoint|pdf)$/.test(entry.path)) return false;
+    return true;
+  }),
+  { path: '/convert/document/document-to-pdf' },
+  { path: '/convert/document/pdf-pages' },
+  { path: '/edit/image/presets' }
+];
 let cursor = 0;
 const pageFailures = [];
 async function pageWorker() {

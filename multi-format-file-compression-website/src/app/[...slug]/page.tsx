@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Catalog from '../../components/Catalog';
 import ToolWorkbench from '../../components/ToolWorkbench';
-import { categoryFor, cleanTitle, entries, entryByPath, relatedEntries } from '../../tools';
+import { categoryFor, cleanTitle, descriptionFor, entries, entryByPath, relatedEntries } from '../../tools';
 
 type PageProps = { params: Promise<{ slug: string[] }> };
 
@@ -25,8 +25,9 @@ export default async function ToolPage({ params }: PageProps) {
     return (
       <main className="shell-main">
         <section className="page-head">
-          <p className="eyebrow">{categoryFor(path)}</p>
-          <h1>{cleanTitle(entry.title)}</h1>
+          <p className="eyebrow">{path === '/blog' ? 'Блог' : 'Каталог'}</p>
+          <h1>{path === '/blog' ? 'Блог' : 'Онлайн-инструменты'}</h1>
+          <p>{path === '/blog' ? 'Краткие разборы форматов и повседневных задач.' : 'Ищите по задаче. Варианты формата, площадки и размера выбираются внутри инструмента.'}</p>
         </section>
         <Catalog initialCategory={path === '/blog' ? 'Блог' : 'Все'} />
       </main>
@@ -42,7 +43,7 @@ export default async function ToolPage({ params }: PageProps) {
       <section className="page-head">
         <p className="eyebrow">{category}</p>
         <h1>{cleanTitle(entry.title)}</h1>
-        <p>Рабочая область инструмента находится ниже. Связанные инструменты собраны в конце страницы.</p>
+        <p>{descriptionFor(entry)}</p>
       </section>
       <section className="workbench" data-tool-path={path} aria-label="Рабочая область инструмента">
         <ToolWorkbench path={path} title={cleanTitle(entry.title)} />
@@ -53,9 +54,8 @@ export default async function ToolPage({ params }: PageProps) {
           <div className="tool-grid">
             {related.map((item) => (
               <Link key={item.path} className="tool-card" href={item.path}>
-                <span>{categoryFor(item.path)}</span>
                 <strong>{cleanTitle(item.title)}</strong>
-                <small>{item.path}</small>
+                <p>{descriptionFor(item)}</p>
               </Link>
             ))}
           </div>

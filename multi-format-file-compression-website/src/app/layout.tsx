@@ -17,11 +17,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <Link className="brand" href="/">Легко</Link>
             <nav className="site-nav" aria-label="Основная навигация">
               <Link href="/tools">Инструменты</Link>
-              <Link href="/compress/image">Сжать фото</Link>
-              <Link href="/convert/image">Конвертер</Link>
               <Link href="/cloud-storage">Диск</Link>
-              <Link href="/ai">ИИ-чаты</Link>
+              <Link href="/ai">ИИ</Link>
               <Link href="/blog">Блог</Link>
+              <Link href="/thanks">Поддержать</Link>
             </nav>
           </div>
         </header>
@@ -31,8 +30,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <Link className="brand" href="/">Легко</Link>
             <nav aria-label="Ссылки в подвале">
               <Link href="/tools">Инструменты</Link>
-              <Link href="/share-file">Передать файл</Link>
-              <Link href="/share-photo">Поделиться фото</Link>
+              <Link href="/share-file">Передать файл или фото</Link>
               <Link href="/thanks">Поддержать проект</Link>
             </nav>
             <p>Онлайн-инструменты для повседневных задач.</p>

@@ -45,6 +45,10 @@ function configFor(path: string): Config {
     const accept = last === 'pdf' ? pdfAccept : last === 'word' ? '.docx' : last === 'excel' ? '.xlsx' : last === 'powerpoint' ? '.pptx' : '.pdf,.docx,.xlsx,.pptx,.odt,.ods,.odp,.txt';
     return { operation: 'document-translate', accept, label: 'Перевести документ', defaults: { source: 'ru', target: 'en', format: 'pdf' }, fields: [F('source','Исходный язык','select',languageOptions), F('target','Язык перевода','select',languageOptions), F('format','Формат результата','select',[['pdf','PDF'],['txt','TXT']])], multiple: true, batch: true };
   }
+  if (path === '/edit/image/presets') return { operation: 'image-edit', accept: imageAccept, label: 'Подготовить фото', defaults: { action: 'preset', preset: 'avito', width: 1280, height: 960, fit: 'cover', background: '#ffffff', format: 'jpg', quality: 90 }, fields: [F('preset','Площадка или назначение','select',[['avito','Авито 1280×960'],['marketplaces','Маркетплейсы 1200×1200'],['ozon','Ozon 1200×1600'],['wildberries','Wildberries 900×1200'],['yandex-market','Яндекс Маркет 1080×1080'],['vk-cover','Обложка ВК 1920×768'],['vk-avatar','Аватарка ВК 400×400'],['vk-post','Пост ВК 1080×1350'],['stories','Истории 1080×1920'],['youtube-banner','Шапка YouTube 2560×1440'],['youtube-preview','Превью YouTube 1280×720'],['telegram-avatar','Аватарка Telegram 512×512'],['max-avatar','Аватарка MAX 512×512'],['yandex-direct','Яндекс Директ 1080×607'],['documents','Фото на документы 600×800'],['custom','Свой размер']]), F('width','Ширина в px'), F('height','Высота в px'), F('fit','Способ вписывания','select',fitOptions), F('background','Цвет фона','color'), formatField(editFormatOptions), qualityField], multiple: true, batch: true, hint: 'Выберите назначение, затем при необходимости измените размер вручную.' };
+  if (path === '/edit/image/remove-background') return { operation: 'image-edit', accept: imageAccept, label: 'Обработать фон', defaults: { action: 'remove-background', width: 1200, height: 1200, fit: 'contain', background: '#ffffff', format: '', quality: 90 }, fields: [F('action','Режим','select',[['remove-background','Удалить фон'],['white-background','Белый фон'],['product-white','Товар на белом фоне']]), F('width','Ширина в px'), F('height','Высота в px'), F('fit','Способ вписывания','select',fitOptions), F('background','Цвет фона','color'), formatField(editFormatOptions), qualityField], multiple: true, batch: true };
+  if (path === '/edit/image/color-adjustments') return { operation: 'image-edit', accept: imageAccept, label: 'Настроить изображение', defaults: { action: 'color-adjustments', amount: 1.5, brightness: 1, saturation: 1, contrast: 1, temperature: 0, format: '', quality: 90 }, fields: [F('action','Режим','select',[['color-adjustments','Цвет и яркость'],['brightness','Только яркость'],['black-and-white','Чёрно-белое'],['sharpen','Резкость']]), F('brightness','Яркость'), F('saturation','Насыщенность'), F('contrast','Контрастность'), F('temperature','Температура цвета'), F('amount','Сила резкости'), formatField(editFormatOptions), qualityField], multiple: true, batch: true };
+  if (path === '/edit/image/rotate') return { operation: 'image-edit', accept: imageAccept, label: 'Преобразовать изображение', defaults: { action: 'rotate', angle: 90, direction: 'horizontal', width: 1200, height: 1200, fit: 'contain', radius: 40, background: '#ffffff', format: '', quality: 90 }, fields: [F('action','Режим','select',[['rotate','Повернуть'],['mirror','Отзеркалить'],['make-square','Сделать квадратным'],['rounded-corners','Скруглить углы']]), F('angle','Угол поворота'), F('direction','Направление отражения','select',[['horizontal','По горизонтали'],['vertical','По вертикали']]), F('width','Ширина в px'), F('height','Высота в px'), F('fit','Способ вписывания','select',fitOptions), F('radius','Радиус углов в px'), F('background','Цвет фона','color'), formatField(editFormatOptions), qualityField], multiple: true, batch: true };
   if (path.startsWith('/compress/image')) {
     const targetMatch = last.match(/to-(\d+)(kb|mb)/);
     const targetKb = targetMatch ? Number(targetMatch[1]) * (targetMatch[2] === 'mb' ? 1024 : 1) : 0;
@@ -57,6 +61,7 @@ function configFor(path: string): Config {
   if (path.startsWith('/convert/document/')) {
     if (path.includes('/merge-pdf')) return { operation: 'pdf-merge', accept: pdfAccept, label: 'Объединить PDF', defaults: {}, fields: [], multiple: true, hint: 'Страницы будут добавлены в порядке выбранных файлов.' };
     if (path.includes('/image-to-pdf') || ['jpg-to-pdf','png-to-pdf','webp-to-pdf','jfif-to-pdf','scan-to-pdf'].includes(last)) return { operation: 'image-to-pdf', accept: imageAccept, label: 'Создать PDF', defaults: { pageSize: 'a4' }, fields: [F('pageSize','Размер страницы','select',[['a4','A4'],['fit','По размеру изображения']])], multiple: true };
+    if (last === 'pdf-pages') return { operation: 'pdf-pages', accept: pdfAccept, label: 'Обработать страницы', defaults: { mode: 'pdf-extract-pages', pages: '' }, fields: [F('mode','Действие','select',[['pdf-extract-pages','Извлечь страницы'],['pdf-delete-pages','Удалить страницы'],['pdf-reorder','Изменить порядок'],['pdf-split','Разделить на файлы']]), F('pages','Страницы или порядок, например 1,3-5','text')] };
     if (last === 'delete-pdf-pages') return { operation: 'pdf-delete-pages', accept: pdfAccept, label: 'Удалить страницы', defaults: { pages: '' }, fields: [pagesField] };
     if (last === 'extract-pdf-pages') return { operation: 'pdf-extract-pages', accept: pdfAccept, label: 'Извлечь страницы', defaults: { pages: '' }, fields: [pagesField] };
     if (last === 'extract-pdf-images') return { operation: 'pdf-extract-images', accept: pdfAccept, label: 'Извлечь изображения', defaults: {}, fields: [] };
@@ -67,7 +72,7 @@ function configFor(path: string): Config {
     if (last === 'unlock-pdf') return { operation: 'pdf-unlock', accept: pdfAccept, label: 'Снять пароль с PDF', defaults: { password: '' }, fields: [F('password','Текущий пароль','password')] };
     if (last === 'reorder-pdf-pages') return { operation: 'pdf-reorder', accept: pdfAccept, label: 'Изменить порядок страниц', defaults: { pages: '' }, fields: [F('pages','Новый порядок, например 3,1,2,4-6','text')] };
     if (last === 'split-pdf') return { operation: 'pdf-split', accept: pdfAccept, label: 'Разделить PDF', defaults: { pages: '' }, fields: [F('pages','Группы через точку с запятой, пусто по одной странице','text')] };
-    const accept = last === 'excel-to-pdf' ? '.xlsx,.xls,.ods,.csv' : last === 'powerpoint-to-pdf' ? '.pptx,.ppt,.odp' : '.docx,.doc,.odt,.txt,.md';
+    const accept = '.docx,.doc,.odt,.xlsx,.xls,.ods,.csv,.pptx,.ppt,.odp,.txt,.md';
     return { operation: 'document-to-pdf', accept, label: 'Преобразовать в PDF', defaults: {}, fields: [], multiple: true, batch: true };
   }
   if (path.startsWith('/convert/image')) {
@@ -190,7 +195,7 @@ export default function FileWorkbench({ path }: { path: string }) {
   };
   const processOne = async (selected: File[]) => {
     const form = new FormData();
-    form.append('operation', config.operation);
+    form.append('operation', config.operation === 'pdf-pages' ? String(values.mode || 'pdf-extract-pages') : config.operation);
     form.append('params', JSON.stringify(values));
     selected.forEach((file) => form.append('files', file));
     const response = await fetch('/api/process', { method: 'POST', body: form });
@@ -249,6 +254,15 @@ export default function FileWorkbench({ path }: { path: string }) {
     if (hue < 0) hue += 360;
     setPicked(['HEX ' + hex, 'RGB ' + r + ', ' + g + ', ' + b, 'HSL ' + Math.round(hue) + '°, ' + Math.round(saturation * 100) + '%, ' + Math.round(lightness * 100) + '%', 'Непрозрачность ' + Math.round(a / 255 * 100) + '%'].join('\n'));
   };
+  const updateValue = (id: string, value: string) => {
+    if (id === 'preset') {
+      const sizes: Record<string, [number, number, string]> = { avito: [1280, 960, 'cover'], marketplaces: [1200, 1200, 'contain'], ozon: [1200, 1600, 'contain'], wildberries: [900, 1200, 'contain'], 'yandex-market': [1080, 1080, 'contain'], 'vk-cover': [1920, 768, 'cover'], 'vk-avatar': [400, 400, 'cover'], 'vk-post': [1080, 1350, 'cover'], stories: [1080, 1920, 'cover'], 'youtube-banner': [2560, 1440, 'cover'], 'youtube-preview': [1280, 720, 'cover'], 'telegram-avatar': [512, 512, 'cover'], 'max-avatar': [512, 512, 'cover'], 'yandex-direct': [1080, 607, 'cover'], documents: [600, 800, 'cover'], custom: [1200, 1200, 'contain'] };
+      const size = sizes[value] || sizes.custom;
+      setValues({ ...values, preset: value, width: size[0], height: size[1], fit: size[2] });
+      return;
+    }
+    setValues({ ...values, [id]: value });
+  };
   return <div className='wb'>
     {config.hint && <p>{config.hint}</p>}
     <div className={drag ? 'dropzone drag' : 'dropzone'} onClick={() => inputRef.current?.click()} onDragOver={(event) => { event.preventDefault(); setDrag(true); }} onDragLeave={() => setDrag(false)} onDrop={(event) => { event.preventDefault(); setDrag(false); addFiles(event.dataTransfer.files); }}>
@@ -262,7 +276,7 @@ export default function FileWorkbench({ path }: { path: string }) {
       {pickerUrl ? <canvas ref={canvasRef} className='picker-canvas' onClick={pickColor} /> : <p>После загрузки изображение появится здесь.</p>}
       {picked && <div className='result-box'><pre>{picked}</pre><button type='button' className='btn secondary' onClick={() => navigator.clipboard.writeText(picked)}>Копировать значения</button></div>}
     </> : <>
-      {!!config.fields.length && <div className='wb-grid2'>{config.fields.map((field) => <label key={field.id} className='field'><span>{field.label}</span>{field.type === 'select' ? <select value={String(values[field.id] ?? '')} onChange={(event) => setValues({ ...values, [field.id]: event.target.value })}>{(field.options || []).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select> : field.type === 'checkbox' ? <input type='checkbox' checked={Boolean(values[field.id])} onChange={(event) => setValues({ ...values, [field.id]: event.target.checked })} /> : <input type={field.type || 'number'} step={field.step} value={String(values[field.id] ?? '')} onChange={(event) => setValues({ ...values, [field.id]: field.type === 'text' || field.type === 'password' || field.type === 'color' ? event.target.value : event.target.value === '' ? 0 : Number(event.target.value) })} />}</label>)}</div>}
+      {!!config.fields.length && <div className='wb-grid2'>{config.fields.map((field) => <label key={field.id} className='field'><span>{field.label}</span>{field.type === 'select' ? <select value={String(values[field.id] ?? '')} onChange={(event) => updateValue(field.id, event.target.value)}>{(field.options || []).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select> : field.type === 'checkbox' ? <input type='checkbox' checked={Boolean(values[field.id])} onChange={(event) => setValues({ ...values, [field.id]: event.target.checked })} /> : <input type={field.type || 'number'} step={field.step} value={String(values[field.id] ?? '')} onChange={(event) => setValues({ ...values, [field.id]: field.type === 'text' || field.type === 'password' || field.type === 'color' ? event.target.value : event.target.value === '' ? 0 : Number(event.target.value) })} />}</label>)}</div>}
       <button type='button' className='btn' disabled={working} onClick={process}>{working ? status || 'Обработка' : config.label}</button>
     </>}
     {status && !working && <p>{status}</p>}
@@ -275,3 +289,5 @@ export default function FileWorkbench({ path }: { path: string }) {
     </div>}
   </div>;
 }
+
+
